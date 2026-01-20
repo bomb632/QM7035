@@ -1,0 +1,858 @@
+# memory map file, output by NYASM 2.80 [Build: 251121.00] linker.
+#
+# address start from 0 is ROM
+# address start from 20000000 is RAM (R-page)
+# address start from 20800000 is RAM (F-page)
+# address start from 21000000 is RAM (S-page)
+# address start from 21800000 is RAM (T-page)
+# address = 0xFFFFFFFF means that there is no space to allocate.
+#
+
+Module list:
+------------
+main.o:
+    .debug_line          offset:0x0        size:0x1b9b (7067)
+    .debug_info          offset:0x0        size:0x602 (1538)
+    .debug_abbrev        offset:0x0        size:0x24 (36)
+    .debug_ranges        offset:0x0        size:0x188 (392)
+    .debug_aranges       offset:0x0        size:0x190 (400)
+    share_bank           offset:0x2000007f size:0x1
+    share_bank           offset:0x2000007e size:0x1
+    share_bank           offset:0x2000007d size:0x1
+    share_bank           offset:0x2000007c size:0x1
+    share_bank           offset:0x2000007b size:0x1
+    uninit               offset:0x20000020 size:0x1
+    uninit               offset:0x20000021 size:0x1
+    uninit               offset:0x20000022 size:0x1
+    uninit               offset:0x20000023 size:0x1
+    uninit               offset:0x20000024 size:0x1
+    uninit               offset:0x20000025 size:0x1
+    uninit               offset:0x20000026 size:0x1
+    uninit               offset:0x20000027 size:0x1
+    uninit               offset:0x20000028 size:0x1
+    uninit               offset:0x20000029 size:0x1
+    uninit               offset:0x2000002a size:0x1
+    uninit               offset:0x2000002b size:0x1
+    uninit               offset:0x2000002c size:0x1
+    uninit               offset:0x2000002d size:0x1
+    uninit               offset:0x2000002e size:0x1
+    idata                offset:0x20000031 size:0x1
+    idata                offset:0x20000032 size:0x1
+    idata                offset:0x20000033 size:0x1
+    idata                offset:0x20000034 size:0x1
+    idata                offset:0x20000035 size:0x1
+    idata                offset:0x20000036 size:0x1
+    idata                offset:0x20000037 size:0x1
+    idata                offset:0x20000038 size:0x1
+    idata                offset:0x20000039 size:0x1
+    idata                offset:0x2000003a size:0x1
+    idata                offset:0x2000003b size:0x1
+    idata                offset:0x2000003c size:0x1
+    idata                offset:0x2000003d size:0x1
+    idata                offset:0x2000003e size:0x1
+    idata                offset:0x2000003f size:0x1
+    idata                offset:0x20000040 size:0x1
+    idata                offset:0x20000041 size:0x1
+    idata                offset:0x20000042 size:0x1
+    idata                offset:0x20000043 size:0x1
+    idata                offset:0x2000002f size:0x2
+    idata                offset:0x20000044 size:0x1
+    idata                offset:0x20000045 size:0x1
+    idata                offset:0x20000046 size:0x1
+    idata                offset:0x20000047 size:0x1
+    idata                offset:0x20000048 size:0x1
+    idata                offset:0x20000049 size:0x1
+    idata                offset:0x2000004a size:0x1
+    idata                offset:0x2000004b size:0x1
+    idata                offset:0x2000004c size:0x1
+    idata                offset:0x2000004d size:0x1
+    idata                offset:0x2000004e size:0x1
+    idata                offset:0x2000004f size:0x1
+    idata                offset:0x20000050 size:0x1
+    idata                offset:0x20000051 size:0x1
+    idata                offset:0x20000052 size:0x1
+    idata                offset:0x20000053 size:0x1
+    idata                offset:0x20000054 size:0x1
+    .text                offset:0x0        size:0x1
+    .text                offset:0x8        size:0x1
+    code                 offset:0x1b8      size:0x85 (133)
+    code                 offset:0x495      size:0x32 (50)
+    code                 offset:0x53b      size:0x8
+    code                 offset:0x103      size:0xb5 (181)
+    code                 offset:0x39d      size:0x5e (94)
+    code                 offset:0x543      size:0x7
+    code                 offset:0x518      size:0xc (12)
+    code                 offset:0x524      size:0xc (12)
+    code                 offset:0x337      size:0x66 (102)
+    code                 offset:0x530      size:0xb (11)
+    code                 offset:0x550      size:0x1
+    code                 offset:0x54a      size:0x3
+    code                 offset:0x9        size:0xfa (250)
+    code                 offset:0x3fb      size:0x52 (82)
+    code                 offset:0x54d      size:0x3
+    code                 offset:0x23d      size:0x85 (133)
+    code                 offset:0x2c2      size:0x75 (117)
+    code                 offset:0x3        size:0x5
+    code                 offset:0x44d      size:0x48 (72)
+    code                 offset:0x4f0      size:0x28 (40)
+
+NY8B062F.a:
+    .debug_line          offset:0x1b9b     size:0x576 (1398)
+    .debug_info          offset:0x602      size:0x2d (45)
+    .debug_abbrev        offset:0x24       size:0xf (15)
+    .debug_ranges        offset:0x188      size:0x284 (644)
+    .debug_aranges       offset:0x190      size:0x28c (652)
+    .text                offset:0x20000000 size:0x1
+    .text                offset:0x20000001 size:0x1
+    .text                offset:0x20000002 size:0x1
+    .text                offset:0x20000003 size:0x1
+    .text                offset:0x20000004 size:0x1
+    .text                offset:0x20000005 size:0x1
+    .text                offset:0x20000006 size:0x1
+    .text                offset:0x20000007 size:0x1
+    .text                offset:0x20000008 size:0x1
+    .text                offset:0x20000009 size:0x1
+    .text                offset:0x2000000a size:0x1
+    .text                offset:0x2000000b size:0x1
+    .text                offset:0x2000000c size:0x1
+    .text                offset:0x2000000d size:0x1
+    .text                offset:0x2000000e size:0x1
+    .text                offset:0x2000000f size:0x1
+    .text                offset:0x20000010 size:0x1
+    .text                offset:0x20000011 size:0x1
+    .text                offset:0x20000012 size:0x1
+    .text                offset:0x20000013 size:0x1
+    .text                offset:0x20000014 size:0x1
+    .text                offset:0x20000015 size:0x1
+    .text                offset:0x20000016 size:0x1
+    .text                offset:0x20000017 size:0x1
+    .text                offset:0x20000018 size:0x1
+    .text                offset:0x20000019 size:0x1
+    .text                offset:0x2000001a size:0x1
+    .text                offset:0x2000001b size:0x1
+    .text                offset:0x2000001c size:0x1
+    .text                offset:0x2000001d size:0x1
+    .text                offset:0x2000001e size:0x1
+    .text                offset:0x2000001f size:0x1
+    .text                offset:0x20000080 size:0x1
+    .text                offset:0x20000081 size:0x1
+    .text                offset:0x20000082 size:0x1
+    .text                offset:0x20000083 size:0x1
+    .text                offset:0x20000084 size:0x1
+    .text                offset:0x20000085 size:0x1
+    .text                offset:0x20000086 size:0x1
+    .text                offset:0x20000087 size:0x1
+    .text                offset:0x20000088 size:0x1
+    .text                offset:0x20000089 size:0x1
+    .text                offset:0x2000008a size:0x1
+    .text                offset:0x2000008b size:0x1
+    .text                offset:0x2000008c size:0x1
+    .text                offset:0x2000008d size:0x1
+    .text                offset:0x2000008e size:0x1
+    .text                offset:0x2000008f size:0x1
+    .text                offset:0x20000090 size:0x1
+    .text                offset:0x20000091 size:0x1
+    .text                offset:0x20000092 size:0x1
+    .text                offset:0x20000093 size:0x1
+    .text                offset:0x20000094 size:0x1
+    .text                offset:0x20000095 size:0x1
+    .text                offset:0x20000096 size:0x1
+    .text                offset:0x20000097 size:0x1
+    .text                offset:0x20000098 size:0x1
+    .text                offset:0x20000099 size:0x1
+    .text                offset:0x2000009a size:0x1
+    .text                offset:0x2000009b size:0x1
+    .text                offset:0x2000009c size:0x1
+    .text                offset:0x2000009d size:0x1
+    .text                offset:0x2000009e size:0x1
+    .text                offset:0x2000009f size:0x1
+    .text                offset:0x200000c0 size:0x1
+    .text                offset:0x200000c1 size:0x1
+    .text                offset:0x200000c2 size:0x1
+    .text                offset:0x200000c3 size:0x1
+    .text                offset:0x200000c4 size:0x1
+    .text                offset:0x200000c5 size:0x1
+    .text                offset:0x200000c6 size:0x1
+    .text                offset:0x200000c7 size:0x1
+    .text                offset:0x200000c8 size:0x1
+    .text                offset:0x200000c9 size:0x1
+    .text                offset:0x200000ca size:0x1
+    .text                offset:0x200000cb size:0x1
+    .text                offset:0x200000cc size:0x1
+    .text                offset:0x200000cd size:0x1
+    .text                offset:0x200000ce size:0x1
+    .text                offset:0x200000cf size:0x1
+    .text                offset:0x200000d0 size:0x1
+    .text                offset:0x200000d1 size:0x1
+    .text                offset:0x200000d2 size:0x1
+    .text                offset:0x200000d3 size:0x1
+    .text                offset:0x200000d4 size:0x1
+    .text                offset:0x200000d5 size:0x1
+    .text                offset:0x200000d6 size:0x1
+    .text                offset:0x200000d7 size:0x1
+    .text                offset:0x200000d8 size:0x1
+    .text                offset:0x200000d9 size:0x1
+    .text                offset:0x200000da size:0x1
+    .text                offset:0x200000db size:0x1
+    .text                offset:0x200000dc size:0x1
+    .text                offset:0x200000dd size:0x1
+    .text                offset:0x200000de size:0x1
+    .text                offset:0x200000df size:0x1
+    .text                offset:0x200000e0 size:0x1
+    .text                offset:0x200000e1 size:0x1
+    .text                offset:0x200000e2 size:0x1
+    .text                offset:0x200000e3 size:0x1
+    .text                offset:0x200000e4 size:0x1
+    .text                offset:0x200000e5 size:0x1
+    .text                offset:0x200000e6 size:0x1
+    .text                offset:0x200000e7 size:0x1
+    .text                offset:0x200000e8 size:0x1
+    .text                offset:0x200000e9 size:0x1
+    .text                offset:0x200000ea size:0x1
+    .text                offset:0x200000eb size:0x1
+    .text                offset:0x200000ec size:0x1
+    .text                offset:0x200000ed size:0x1
+    .text                offset:0x200000ee size:0x1
+    .text                offset:0x200000ef size:0x1
+    .text                offset:0x200000f0 size:0x1
+    .text                offset:0x200000f1 size:0x1
+    .text                offset:0x200000f2 size:0x1
+    .text                offset:0x200000f3 size:0x1
+    .text                offset:0x200000f4 size:0x1
+    .text                offset:0x200000f5 size:0x1
+    .text                offset:0x200000f6 size:0x1
+    .text                offset:0x200000f7 size:0x1
+    .text                offset:0x200000f8 size:0x1
+    .text                offset:0x200000f9 size:0x1
+    .text                offset:0x200000fa size:0x1
+    .text                offset:0x200000fb size:0x1
+    .text                offset:0x200000fc size:0x1
+    .text                offset:0x200000fd size:0x1
+    .text                offset:0x200000fe size:0x1
+    .text                offset:0x200000ff size:0x1
+    .text                offset:0x20800000 size:0x1
+    .text                offset:0x20800005 size:0x1
+    .text                offset:0x20800006 size:0x1
+    .text                offset:0x20800009 size:0x1
+    .text                offset:0x2080000a size:0x1
+    .text                offset:0x2080000c size:0x1
+    .text                offset:0x2080000e size:0x1
+    .text                offset:0x2080000f size:0x1
+    .text                offset:0x21000000 size:0x1
+    .text                offset:0x21000001 size:0x1
+    .text                offset:0x21000002 size:0x1
+    .text                offset:0x21000003 size:0x1
+    .text                offset:0x21000004 size:0x1
+    .text                offset:0x21000005 size:0x1
+    .text                offset:0x21000006 size:0x1
+    .text                offset:0x21000007 size:0x1
+    .text                offset:0x21000008 size:0x1
+    .text                offset:0x21000009 size:0x1
+    .text                offset:0x2100000a size:0x1
+    .text                offset:0x2100000b size:0x1
+    .text                offset:0x2100000c size:0x1
+    .text                offset:0x2100000d size:0x1
+    .text                offset:0x2100000e size:0x1
+    .text                offset:0x2100000f size:0x1
+    .text                offset:0x21000010 size:0x1
+    .text                offset:0x21000011 size:0x1
+    .text                offset:0x21000012 size:0x1
+    .text                offset:0x21000013 size:0x1
+    .text                offset:0x21000014 size:0x1
+    .text                offset:0x21000015 size:0x1
+    .text                offset:0x21000016 size:0x1
+    .text                offset:0x21000018 size:0x1
+
+libsdcc_bankram.a:
+
+bank2_8b.a:
+    .debug_line          offset:0x2112     size:0x3c (60)
+    .debug_info          offset:0x630      size:0x2b (43)
+    .debug_abbrev        offset:0x34       size:0xf (15)
+    .debug_ranges        offset:0x40c      size:0x8
+    .debug_aranges       offset:0x41c      size:0x10 (16)
+    startup              offset:0x1        size:0x2
+
+cb_file:
+
+
+Segment list:
+Name                 Start      Size
+-----------------------------------
+.text                0x20000000 0x1
+.text                0x20000001 0x1
+.text                0x20000002 0x1
+.text                0x20000003 0x1
+.text                0x20000004 0x1
+.text                0x20000005 0x1
+.text                0x20000006 0x1
+.text                0x20000007 0x1
+.text                0x20000008 0x1
+.text                0x20000009 0x1
+.text                0x2000000a 0x1
+.text                0x2000000b 0x1
+.text                0x2000000c 0x1
+.text                0x2000000d 0x1
+.text                0x2000000e 0x1
+.text                0x2000000f 0x1
+.text                0x20000010 0x1
+.text                0x20000011 0x1
+.text                0x20000012 0x1
+.text                0x20000013 0x1
+.text                0x20000014 0x1
+.text                0x20000015 0x1
+.text                0x20000016 0x1
+.text                0x20000017 0x1
+.text                0x20000018 0x1
+.text                0x20000019 0x1
+.text                0x2000001a 0x1
+.text                0x2000001b 0x1
+.text                0x2000001c 0x1
+.text                0x2000001d 0x1
+.text                0x2000001e 0x1
+.text                0x2000001f 0x1
+uninit               0x20000020 0x1
+uninit               0x20000021 0x1
+uninit               0x20000022 0x1
+uninit               0x20000023 0x1
+uninit               0x20000024 0x1
+uninit               0x20000025 0x1
+uninit               0x20000026 0x1
+uninit               0x20000027 0x1
+uninit               0x20000028 0x1
+uninit               0x20000029 0x1
+uninit               0x2000002a 0x1
+uninit               0x2000002b 0x1
+uninit               0x2000002c 0x1
+uninit               0x2000002d 0x1
+uninit               0x2000002e 0x1
+idata                0x2000002f 0x2
+idata                0x20000031 0x1
+idata                0x20000032 0x1
+idata                0x20000033 0x1
+idata                0x20000034 0x1
+idata                0x20000035 0x1
+idata                0x20000036 0x1
+idata                0x20000037 0x1
+idata                0x20000038 0x1
+idata                0x20000039 0x1
+idata                0x2000003a 0x1
+idata                0x2000003b 0x1
+idata                0x2000003c 0x1
+idata                0x2000003d 0x1
+idata                0x2000003e 0x1
+idata                0x2000003f 0x1
+idata                0x20000040 0x1
+idata                0x20000041 0x1
+idata                0x20000042 0x1
+idata                0x20000043 0x1
+idata                0x20000044 0x1
+idata                0x20000045 0x1
+idata                0x20000046 0x1
+idata                0x20000047 0x1
+idata                0x20000048 0x1
+idata                0x20000049 0x1
+idata                0x2000004a 0x1
+idata                0x2000004b 0x1
+idata                0x2000004c 0x1
+idata                0x2000004d 0x1
+idata                0x2000004e 0x1
+idata                0x2000004f 0x1
+idata                0x20000050 0x1
+idata                0x20000051 0x1
+idata                0x20000052 0x1
+idata                0x20000053 0x1
+idata                0x20000054 0x1
+share_bank           0x2000007b 0x1
+share_bank           0x2000007c 0x1
+share_bank           0x2000007d 0x1
+share_bank           0x2000007e 0x1
+share_bank           0x2000007f 0x1
+.text                0x20000080 0x1
+.text                0x20000081 0x1
+.text                0x20000082 0x1
+.text                0x20000083 0x1
+.text                0x20000084 0x1
+.text                0x20000085 0x1
+.text                0x20000086 0x1
+.text                0x20000087 0x1
+.text                0x20000088 0x1
+.text                0x20000089 0x1
+.text                0x2000008a 0x1
+.text                0x2000008b 0x1
+.text                0x2000008c 0x1
+.text                0x2000008d 0x1
+.text                0x2000008e 0x1
+.text                0x2000008f 0x1
+.text                0x20000090 0x1
+.text                0x20000091 0x1
+.text                0x20000092 0x1
+.text                0x20000093 0x1
+.text                0x20000094 0x1
+.text                0x20000095 0x1
+.text                0x20000096 0x1
+.text                0x20000097 0x1
+.text                0x20000098 0x1
+.text                0x20000099 0x1
+.text                0x2000009a 0x1
+.text                0x2000009b 0x1
+.text                0x2000009c 0x1
+.text                0x2000009d 0x1
+.text                0x2000009e 0x1
+.text                0x2000009f 0x1
+.text                0x200000c0 0x1
+.text                0x200000c1 0x1
+.text                0x200000c2 0x1
+.text                0x200000c3 0x1
+.text                0x200000c4 0x1
+.text                0x200000c5 0x1
+.text                0x200000c6 0x1
+.text                0x200000c7 0x1
+.text                0x200000c8 0x1
+.text                0x200000c9 0x1
+.text                0x200000ca 0x1
+.text                0x200000cb 0x1
+.text                0x200000cc 0x1
+.text                0x200000cd 0x1
+.text                0x200000ce 0x1
+.text                0x200000cf 0x1
+.text                0x200000d0 0x1
+.text                0x200000d1 0x1
+.text                0x200000d2 0x1
+.text                0x200000d3 0x1
+.text                0x200000d4 0x1
+.text                0x200000d5 0x1
+.text                0x200000d6 0x1
+.text                0x200000d7 0x1
+.text                0x200000d8 0x1
+.text                0x200000d9 0x1
+.text                0x200000da 0x1
+.text                0x200000db 0x1
+.text                0x200000dc 0x1
+.text                0x200000dd 0x1
+.text                0x200000de 0x1
+.text                0x200000df 0x1
+.text                0x200000e0 0x1
+.text                0x200000e1 0x1
+.text                0x200000e2 0x1
+.text                0x200000e3 0x1
+.text                0x200000e4 0x1
+.text                0x200000e5 0x1
+.text                0x200000e6 0x1
+.text                0x200000e7 0x1
+.text                0x200000e8 0x1
+.text                0x200000e9 0x1
+.text                0x200000ea 0x1
+.text                0x200000eb 0x1
+.text                0x200000ec 0x1
+.text                0x200000ed 0x1
+.text                0x200000ee 0x1
+.text                0x200000ef 0x1
+.text                0x200000f0 0x1
+.text                0x200000f1 0x1
+.text                0x200000f2 0x1
+.text                0x200000f3 0x1
+.text                0x200000f4 0x1
+.text                0x200000f5 0x1
+.text                0x200000f6 0x1
+.text                0x200000f7 0x1
+.text                0x200000f8 0x1
+.text                0x200000f9 0x1
+.text                0x200000fa 0x1
+.text                0x200000fb 0x1
+.text                0x200000fc 0x1
+.text                0x200000fd 0x1
+.text                0x200000fe 0x1
+.text                0x200000ff 0x1
+.text                0x20800000 0x1
+.text                0x20800005 0x1
+.text                0x20800006 0x1
+.text                0x20800009 0x1
+.text                0x2080000a 0x1
+.text                0x2080000c 0x1
+.text                0x2080000e 0x1
+.text                0x2080000f 0x1
+.text                0x21000000 0x1
+.text                0x21000001 0x1
+.text                0x21000002 0x1
+.text                0x21000003 0x1
+.text                0x21000004 0x1
+.text                0x21000005 0x1
+.text                0x21000006 0x1
+.text                0x21000007 0x1
+.text                0x21000008 0x1
+.text                0x21000009 0x1
+.text                0x2100000a 0x1
+.text                0x2100000b 0x1
+.text                0x2100000c 0x1
+.text                0x2100000d 0x1
+.text                0x2100000e 0x1
+.text                0x2100000f 0x1
+.text                0x21000010 0x1
+.text                0x21000011 0x1
+.text                0x21000012 0x1
+.text                0x21000013 0x1
+.text                0x21000014 0x1
+.text                0x21000015 0x1
+.text                0x21000016 0x1
+.text                0x21000018 0x1
+
+Symbol list by name:
+Name                      Value
+--------------------------------
+___cinit_load__           0x3b4 (948)
+___cinit_run__            0x3b4 (948)
+___cinit_size__           0x29 (41)
+___fs2schar               no used
+___fs2sint                no used
+___fs2slong               no used
+___fs2uchar               no used
+___fs2uint                no used
+___fs2ulong               no used
+___fsadd                  no used
+___fsdiv                  no used
+___fseq                   no used
+___fslt                   no used
+___fsmul                  no used
+___fsneq                  no used
+___fssub                  no used
+___math_temp_1            no used
+___math_temp_2            no used
+___math_temp_3            no used
+___math_temp_4            no used
+___math_temp_5            no used
+___math_temp_6            no used
+___math_temp_7            no used
+___math_temp_8            no used
+___math_temp_9            no used
+___reserved_0x0007        0x20000007
+___reserved_0x000D        0x2000000d
+___reserved_0x001D        0x2000001d
+___reserved_0x001E        0x2000001e
+___reserved_0x0080        0x20000080
+___reserved_0x0081        0x20000081
+___reserved_0x0082        0x20000082
+___reserved_0x0083        0x20000083
+___reserved_0x0084        0x20000084
+___reserved_0x0085        0x20000085
+___reserved_0x0086        0x20000086
+___reserved_0x0087        0x20000087
+___reserved_0x0088        0x20000088
+___reserved_0x0089        0x20000089
+___reserved_0x008A        0x2000008a
+___reserved_0x008B        0x2000008b
+___reserved_0x008C        0x2000008c
+___reserved_0x008D        0x2000008d
+___reserved_0x008E        0x2000008e
+___reserved_0x008F        0x2000008f
+___reserved_0x0090        0x20000090
+___reserved_0x0091        0x20000091
+___reserved_0x0092        0x20000092
+___reserved_0x0093        0x20000093
+___reserved_0x0094        0x20000094
+___reserved_0x0095        0x20000095
+___reserved_0x0096        0x20000096
+___reserved_0x0097        0x20000097
+___reserved_0x0098        0x20000098
+___reserved_0x0099        0x20000099
+___reserved_0x009A        0x2000009a
+___reserved_0x009B        0x2000009b
+___reserved_0x009C        0x2000009c
+___reserved_0x009D        0x2000009d
+___reserved_0x009E        0x2000009e
+___reserved_0x009F        0x2000009f
+___reserved_0x00C0        0x200000c0
+___reserved_0x00C1        0x200000c1
+___reserved_0x00C2        0x200000c2
+___reserved_0x00C3        0x200000c3
+___reserved_0x00C4        0x200000c4
+___reserved_0x00C5        0x200000c5
+___reserved_0x00C6        0x200000c6
+___reserved_0x00C7        0x200000c7
+___reserved_0x00C8        0x200000c8
+___reserved_0x00C9        0x200000c9
+___reserved_0x00CA        0x200000ca
+___reserved_0x00CB        0x200000cb
+___reserved_0x00CC        0x200000cc
+___reserved_0x00CD        0x200000cd
+___reserved_0x00CE        0x200000ce
+___reserved_0x00CF        0x200000cf
+___reserved_0x00D0        0x200000d0
+___reserved_0x00D1        0x200000d1
+___reserved_0x00D2        0x200000d2
+___reserved_0x00D3        0x200000d3
+___reserved_0x00D4        0x200000d4
+___reserved_0x00D5        0x200000d5
+___reserved_0x00D6        0x200000d6
+___reserved_0x00D7        0x200000d7
+___reserved_0x00D8        0x200000d8
+___reserved_0x00D9        0x200000d9
+___reserved_0x00DA        0x200000da
+___reserved_0x00DB        0x200000db
+___reserved_0x00DC        0x200000dc
+___reserved_0x00DD        0x200000dd
+___reserved_0x00DE        0x200000de
+___reserved_0x00DF        0x200000df
+___reserved_0x00E0        0x200000e0
+___reserved_0x00E1        0x200000e1
+___reserved_0x00E2        0x200000e2
+___reserved_0x00E3        0x200000e3
+___reserved_0x00E4        0x200000e4
+___reserved_0x00E5        0x200000e5
+___reserved_0x00E6        0x200000e6
+___reserved_0x00E7        0x200000e7
+___reserved_0x00E8        0x200000e8
+___reserved_0x00E9        0x200000e9
+___reserved_0x00EA        0x200000ea
+___reserved_0x00EB        0x200000eb
+___reserved_0x00EC        0x200000ec
+___reserved_0x00ED        0x200000ed
+___reserved_0x00EE        0x200000ee
+___reserved_0x00EF        0x200000ef
+___reserved_0x00F0        0x200000f0
+___reserved_0x00F1        0x200000f1
+___reserved_0x00F2        0x200000f2
+___reserved_0x00F3        0x200000f3
+___reserved_0x00F4        0x200000f4
+___reserved_0x00F5        0x200000f5
+___reserved_0x00F6        0x200000f6
+___reserved_0x00F7        0x200000f7
+___reserved_0x00F8        0x200000f8
+___reserved_0x00F9        0x200000f9
+___reserved_0x00FA        0x200000fa
+___reserved_0x00FB        0x200000fb
+___reserved_0x00FC        0x200000fc
+___reserved_0x00FD        0x200000fd
+___reserved_0x00FE        0x200000fe
+___reserved_0x00FF        0x200000ff
+___schar2fs               no used
+___sint2fs                no used
+___slong2fs               no used
+___STK00                  0x2000007b
+___STK01                  0x2000007c
+___STK02                  no used
+___STK03                  no used
+___STK04                  no used
+___STK05                  no used
+___STK06                  no used
+___STK07                  no used
+___STK08                  no used
+___STK09                  no used
+___STK10                  no used
+___STK11                  no used
+___STK12                  no used
+___uchar2fs               no used
+___uint2fs                no used
+___ulong2fs               no used
+__checksum                0x430 (1072)
+__CHECKSUM_ADDR__         0x430 (1072)
+__codeptrget1             no used
+__divschar                no used
+__divsint                 no used
+__divslong                no used
+__divsuchar               no used
+__divsuint                no used
+__divsulong               no used
+__divuchar                no used
+__divuint                 no used
+__divulong                no used
+__divuschar               no used
+__divusint                no used
+__divuslong               no used
+__gptrget                 no used
+__gptrget1                no used
+__gptrget2                no used
+__gptrget3                no used
+__gptrget4                no used
+__gptrput                 no used
+__gptrput1                no used
+__gptrput2                no used
+__gptrput3                no used
+__gptrput4                no used
+__idata_total_size__      0x26 (38)
+__modschar                no used
+__modsint                 no used
+__modslong                no used
+__modsuchar               no used
+__modsuint                no used
+__modsulong               no used
+__moduchar                no used
+__moduint                 no used
+__modulong                no used
+__moduschar               no used
+__modusint                no used
+__moduslong               no used
+__mulchar                 no used
+__mulint                  no used
+__mullong                 no used
+__mulschar                no used
+__mulsuchar               no used
+__muluchar                no used
+__muluschar               no used
+__nyc_ny8_startup         0x1
+__share_bank_total_size__ 0x5
+__uninit_total_size__     0xf (15)
+_ABPLCON                  0x2000000b
+_ABPLCONbits              0x2000000b
+_ADCR                     0x20000014
+_ADCRbits                 0x20000014
+_ADD                      0x20000012
+_ADJMD                    0x20000017
+_ADJMDbits                0x20000017
+_ADMD                     0x20000010
+_ADMDbits                 0x20000010
+_ADR                      0x20000011
+_ADRbits                  0x20000011
+_ADVREFH                  0x20000013
+_ADVREFHbits              0x20000013
+_ANAEN                    0x2000001a
+_ANAENbits                0x2000001a
+_APHCON                   0x20800009
+_AWUCON                   0x20000015
+_AWUCONbits               0x20000015
+_BODCON                   0x2080000c
+_BPHCON                   0x2000000c
+_BPHCONbits               0x2000000c
+_BWUCON                   0x20000009
+_BWUCONbits               0x20000009
+_BZ1CR                    0x21000005
+_BZ2CR                    0x2100000e
+_BZ3CR                    0x21000015
+_clear_ram                no used
+_CMPCR                    0x2080000e
+_delay_ms                 0x3dd (989)
+_delay_us                 no used
+_enter_sleep_flag         0x20000048
+_FSR                      0x20000004
+_INDF                     0x20000000
+_init_parameter           0x3
+_INTE                     0x2000000e
+_INTE2                    0x2000001f
+_INTE2bits                0x2000001f
+_INTEbits                 0x2000000e
+_INTEDG                   0x20000018
+_INTEDGbits               0x20000018
+_INTF                     0x2000000f
+_INTFbits                 0x2000000f
+_IOSTA                    0x20800005
+_IOSTB                    0x20800006
+_IR_flash_flag            0x2000004f
+_IR2_pre_state            0x20000051
+_IR2_PWM_duty             0x2000002f
+_IR2_PWM_time             no used
+_IR2_state                0x20000044
+_IR2_Switch               0x42f (1071)
+_IR3_pre_state            0x20000052
+_IR3_PWM_duty             no used
+_IR3_PWM_time             no used
+_IR3_state                0x20000045
+_IRCR                     0x21000006
+_isr                      0x163 (355)
+_key_handle               0x429 (1065)
+_key_power_off            0x422 (1058)
+_key_scan                 0x42c (1068)
+_key2_change_flag         0x2000004e
+_key2_cnt                 0x20000036
+_key2_cnt1                0x2000003b
+_key2_function            0x31f (799)
+_key2_lock_flag           0x20000038
+_key2_long_flag           0x2000003a
+_key2_num                 0x20000037
+_key2_presss_cnt          0x2000003c
+_key2_scan                0x230 (560)
+_key2_short_flag          0x20000039
+_key2_state               0x2000004d
+_key3_change_flag         0x2000004c
+_key3_cnt                 0x2000003d
+_key3_cnt1                0x20000042
+_key3_function            0x9
+_key3_lock_flag           0x2000003f
+_key3_long_flag           0x20000041
+_key3_num                 0x2000003e
+_key3_pos                 0x2000004a
+_key3_pre_pos             0x2000004b
+_key3_presss_cnt          0x20000043
+_key3_scan                0x1cf (463)
+_key3_short_flag          0x20000040
+_key3_state               0x20000049
+_led_cnt                  0x20000034
+_led_cnt2                 0x20000035
+_light_flash_flag         0x20000050
+_LVD_27_flag              0x20000053
+_LVD_dect_flag            0x20000046
+_LVD_handle               0x41b (1051)
+_LVD_read_flag            0x20000047
+_main                     0x384 (900)
+_multi_16b                no used
+_multi_8b                 no used
+_ON_LONG_state_function   0xce (206)
+_OSCCR                    0x2100000f
+_P4CR1                    0x21000016
+_PACON                    0x20000016
+_PACONbits                0x20000016
+_PCHBUF                   0x2000000a
+_PCL                      0x20000002
+_PCON                     0x20000008
+_PCON1                    0x2080000f
+_PCONbits                 0x20000008
+_PORTA                    0x20000005
+_PORTAbits                0x20000005
+_PORTB                    0x20000006
+_PORTBbits                0x20000006
+_PS0CV                    0x2080000a
+_PS1CV                    0x21000004
+_PS2CV                    0x2100000d
+_PS3CV                    0x21000014
+_PWM1DUTY                 0x21000003
+_PWM2DUTY                 0x2100000c
+_PWM3DUTY                 0x21000013
+_PWM4DUTY                 0x21000018
+_read_14bit_rom           no used
+_read_adc_flag            0x20000054
+_read_LVD                 0x2d3 (723)
+_RFC                      0x2000001b
+_RFCbits                  0x2000001b
+_SET_Green_IR_flash       0x410 (1040)
+_SET_LIGHT_PWM            0x283 (643)
+_SET_LIGHT_PWM_flash      no used
+_slee_time                0x20000033
+_STATUS                   0x20000003
+_T0MD                     0x20800000
+_T1CR1                    0x21000001
+_T1CR2                    0x21000002
+_T2CR1                    0x2100000a
+_T2CR2                    0x2100000b
+_T3CR1                    0x21000011
+_T3CR2                    0x21000012
+_TBHD                     0x21000008
+_TBHP                     0x21000007
+_time_cnt                 0x20000031
+_time_cnt2                0x20000032
+_TM3RH                    0x2000001c
+_TM3RHbits                0x2000001c
+_TMR0                     0x20000001
+_TMR1                     0x21000000
+_TMR2                     0x21000009
+_TMR3                     0x21000010
+_TMRH                     0x20000019
+_TMRHbits                 0x20000019
+_Turn_off_GIR_PWM         0x3fa (1018)
+_Turn_off_light_PWM       0x405 (1029)
+_wakeup_init              0x35f (863)
+PSAVE                     0x2000007f
+SSAVE                     0x2000007e
+STK00                     0x2000007b
+STK01                     0x2000007c
+STK02                     no used
+STK03                     no used
+STK04                     no used
+STK05                     no used
+STK06                     no used
+STK07                     no used
+STK08                     no used
+STK09                     no used
+STK10                     no used
+STK11                     no used
+STK12                     no used
+WSAVE                     0x2000007d
+
