@@ -1,0 +1,1184 @@
+00000000 c7fe                LGOTO    0x1; __nyc_ny8_startup=0x1
+__nyc_ny8_startup:
+00000001 d44b                LCALL    0x3b4; ___cinit_load__=0x3b4
+00000002 c47b                LGOTO    0x384; _main=0x384
+_init_parameter:
+crt0.o:crt0_end:
+00000003 d4a0                LCALL    0x35f; _wakeup_init=0x35f
+00000004 defc                MOVIA    0x3
+00000005 ff4c                MOVAR    0x33
+00000006 ffef                RET
+00000008 c69c                LGOTO    0x163; _isr=0x163
+_key3_function:
+00000009 feb1                MOVR     0x4e, ToAcc
+0000000a f6fc                BTRSS    STATUS, Z
+0000000b c7f0                LGOTO    0xf; main.o:_02339_DS_=0xf
+0000000c feb3                MOVR     0x4c, ToAcc
+0000000d f2fc                BTRSC    STATUS, Z
+0000000e c732                LGOTO    0xcd; main.o:_02342_DS_=0xcd
+main.o:_02339_DS_:
+0000000f fd31                CLRR     0x4e
+00000010 fd33                CLRR     0x4c
+00000011 feb2                MOVR     0x4d, ToAcc
+00000012 f2fc                BTRSC    STATUS, Z
+00000013 c7e3                LGOTO    0x1c; main.o:_02304_DS_=0x1c
+00000014 feb2                MOVR     0x4d, ToAcc
+00000015 dbfb                XORIA    0x4
+00000016 f2fc                BTRSC    STATUS, Z
+00000017 c7e3                LGOTO    0x1c; main.o:_02304_DS_=0x1c
+00000018 d52c                LCALL    0x2d3; _read_LVD=0x2d3
+00000019 feac                MOVR     0x53, ToAcc
+0000001a f6fc                BTRSS    STATUS, Z
+0000001b c732                LGOTO    0xcd; main.o:_02342_DS_=0xcd
+main.o:_02304_DS_:
+0000001c feb2                MOVR     0x4d, ToAcc
+0000001d f2fc                BTRSC    STATUS, Z
+0000001e c7cf                LGOTO    0x30; main.o:_02306_DS_=0x30
+0000001f feb2                MOVR     0x4d, ToAcc
+00000020 dbfe                XORIA    0x1
+00000021 f2fc                BTRSC    STATUS, Z
+00000022 c7b8                LGOTO    0x47; main.o:_02313_DS_=0x47
+00000023 feb2                MOVR     0x4d, ToAcc
+00000024 dbfd                XORIA    0x2
+00000025 f2fc                BTRSC    STATUS, Z
+00000026 c7b3                LGOTO    0x4c; main.o:_02314_DS_=0x4c
+00000027 feb2                MOVR     0x4d, ToAcc
+00000028 dbfc                XORIA    0x3
+00000029 f2fc                BTRSC    STATUS, Z
+0000002a c73e                LGOTO    0xc1; main.o:_02335_DS_=0xc1
+0000002b feb2                MOVR     0x4d, ToAcc
+0000002c dbfb                XORIA    0x4
+0000002d f2fc                BTRSC    STATUS, Z
+0000002e c73b                LGOTO    0xc4; main.o:_02336_DS_=0xc4
+0000002f c732                LGOTO    0xcd; main.o:_02342_DS_=0xcd
+main.o:_02306_DS_:
+00000030 d3dd                LCALL    0x422; _key_power_off=0x422
+00000031 feba                MOVR     0x45, ToAcc
+00000032 dbfb                XORIA    0x4
+00000033 f6fc                BTRSS    STATUS, Z
+00000034 c7c7                LGOTO    0x38; main.o:_02308_DS_=0x38
+00000035 defe                MOVIA    0x1
+00000036 ff2f                MOVAR    0x50
+00000037 c7c6                LGOTO    0x39; main.o:_02309_DS_=0x39
+main.o:_02308_DS_:
+00000038 fd2f                CLRR     0x50
+main.o:_02309_DS_:
+00000039 febb                MOVR     0x44, ToAcc
+0000003a dbfd                XORIA    0x2
+0000003b f6fc                BTRSS    STATUS, Z
+0000003c c7bf                LGOTO    0x40; main.o:_02311_DS_=0x40
+0000003d defe                MOVIA    0x1
+0000003e ff30                MOVAR    0x4f
+0000003f c7be                LGOTO    0x41; main.o:_02312_DS_=0x41
+main.o:_02311_DS_:
+00000040 fd30                CLRR     0x4f
+main.o:_02312_DS_:
+00000041 fd3b                CLRR     0x44
+00000042 fd3a                CLRR     0x45
+00000043 fd38                CLRR     0x47
+00000044 defc                MOVIA    0x3
+00000045 ff4c                MOVAR    0x33
+00000046 c732                LGOTO    0xcd; main.o:_02342_DS_=0xcd
+main.o:_02313_DS_:
+00000047 fd2f                CLRR     0x50
+00000048 fd30                CLRR     0x4f
+00000049 defe                MOVIA    0x1
+0000004a d731                LCALL    0xce; _ON_LONG_state_function=0xce
+0000004b c732                LGOTO    0xcd; main.o:_02342_DS_=0xcd
+main.o:_02314_DS_:
+0000004c feb6                MOVR     0x49, ToAcc
+0000004d dbfc                XORIA    0x3
+0000004e f2fc                BTRSC    STATUS, Z
+0000004f c7ac                LGOTO    0x53; main.o:_02315_DS_=0x53
+00000050 feb6                MOVR     0x49, ToAcc
+00000051 dbfb                XORIA    0x4
+00000052 f2fc                BTRSC    STATUS, Z
+main.o:_02315_DS_:
+00000053 d3dd                LCALL    0x422; _key_power_off=0x422
+00000054 feb6                MOVR     0x49, ToAcc
+00000055 dbfd                XORIA    0x2
+00000056 f6fc                BTRSS    STATUS, Z
+00000057 c799                LGOTO    0x66; main.o:_02333_DS_=0x66
+00000058 e3f9                BCR      PORTB, PB0
+00000059 feb0                MOVR     0x4f, ToAcc
+0000005a f6fc                BTRSS    STATUS, Z
+0000005b c79f                LGOTO    0x60; main.o:_02319_DS_=0x60
+0000005c d3ef                LCALL    0x410; _SET_Green_IR_flash=0x410
+0000005d defd                MOVIA    0x2
+0000005e ff3b                MOVAR    0x44
+0000005f c79c                LGOTO    0x63; main.o:_02320_DS_=0x63
+main.o:_02319_DS_:
+00000060 defe                MOVIA    0x1
+00000061 ff3b                MOVAR    0x44
+00000062 e6f9                BSR      PORTB, PB2
+main.o:_02320_DS_:
+00000063 febb                MOVR     0x44, ToAcc
+00000064 ff2e                MOVAR    0x51
+00000065 c732                LGOTO    0xcd; main.o:_02342_DS_=0xcd
+main.o:_02333_DS_:
+00000066 feb6                MOVR     0x49, ToAcc
+00000067 dbfc                XORIA    0x3
+00000068 f6fc                BTRSS    STATUS, Z
+00000069 c765                LGOTO    0x9a; main.o:_02330_DS_=0x9a
+0000006a feaf                MOVR     0x50, ToAcc
+0000006b f6fc                BTRSS    STATUS, Z
+0000006c c77d                LGOTO    0x82; main.o:_02322_DS_=0x82
+0000006d defb                MOVIA    0x4
+0000006e ff3a                MOVAR    0x45
+0000006f defd                MOVIA    0x2
+00000070 ff3b                MOVAR    0x44
+00000071 dea5                MOVIA    0x5a
+00000072 ff50                MOVAR    0x2f
+00000073 defd                MOVIA    0x2
+00000074 ff4f                MOVAR    0x30
+00000075 defe                MOVIA    0x1
+00000076 ff03                MOVAR    0x7c
+00000077 dea5                MOVIA    0x5a
+00000078 ff04                MOVAR    0x7b
+00000079 defd                MOVIA    0x2
+0000007a d57c                LCALL    0x283; _SET_LIGHT_PWM=0x283
+0000007b defb                MOVIA    0x4
+0000007c ff04                MOVAR    0x7b
+0000007d deff                MOVIA    0x0
+0000007e d422                LCALL    0x3dd; _delay_ms=0x3dd
+0000007f e3f9                BCR      PORTB, PB0
+00000080 e6f9                BSR      PORTB, PB2
+00000081 c76a                LGOTO    0x95; main.o:_02323_DS_=0x95
+main.o:_02322_DS_:
+00000082 defe                MOVIA    0x1
+00000083 ff3a                MOVAR    0x45
+00000084 ded1                MOVIA    0x2e
+00000085 ff50                MOVAR    0x2f
+00000086 defe                MOVIA    0x1
+00000087 ff4f                MOVAR    0x30
+00000088 ff03                MOVAR    0x7c
+00000089 ded1                MOVIA    0x2e
+0000008a ff04                MOVAR    0x7b
+0000008b defe                MOVIA    0x1
+0000008c d57c                LCALL    0x283; _SET_LIGHT_PWM=0x283
+0000008d defb                MOVIA    0x4
+0000008e ff04                MOVAR    0x7b
+0000008f deff                MOVIA    0x0
+00000090 d422                LCALL    0x3dd; _delay_ms=0x3dd
+00000091 defe                MOVIA    0x1
+00000092 ff3b                MOVAR    0x44
+00000093 e3f9                BCR      PORTB, PB0
+00000094 e6f9                BSR      PORTB, PB2
+main.o:_02323_DS_:
+00000095 febb                MOVR     0x44, ToAcc
+00000096 ff2e                MOVAR    0x51
+00000097 feba                MOVR     0x45, ToAcc
+00000098 ff2d                MOVAR    0x52
+00000099 c732                LGOTO    0xcd; main.o:_02342_DS_=0xcd
+main.o:_02330_DS_:
+0000009a feb6                MOVR     0x49, ToAcc
+0000009b dbfb                XORIA    0x4
+0000009c f6fc                BTRSS    STATUS, Z
+0000009d c732                LGOTO    0xcd; main.o:_02342_DS_=0xcd
+0000009e feaf                MOVR     0x50, ToAcc
+0000009f f6fc                BTRSS    STATUS, Z
+000000a0 c74d                LGOTO    0xb2; main.o:_02325_DS_=0xb2
+000000a1 defb                MOVIA    0x4
+000000a2 ff3a                MOVAR    0x45
+000000a3 dea5                MOVIA    0x5a
+000000a4 ff50                MOVAR    0x2f
+000000a5 defd                MOVIA    0x2
+000000a6 ff4f                MOVAR    0x30
+000000a7 defe                MOVIA    0x1
+000000a8 ff03                MOVAR    0x7c
+000000a9 dea5                MOVIA    0x5a
+000000aa ff04                MOVAR    0x7b
+000000ab defd                MOVIA    0x2
+000000ac d57c                LCALL    0x283; _SET_LIGHT_PWM=0x283
+000000ad defb                MOVIA    0x4
+000000ae ff04                MOVAR    0x7b
+000000af deff                MOVIA    0x0
+000000b0 d422                LCALL    0x3dd; _delay_ms=0x3dd
+000000b1 c741                LGOTO    0xbe; main.o:_02326_DS_=0xbe
+main.o:_02325_DS_:
+000000b2 e679                BSR      PORTB, PB3
+000000b3 defe                MOVIA    0x1
+000000b4 ff3a                MOVAR    0x45
+000000b5 ded1                MOVIA    0x2e
+000000b6 ff50                MOVAR    0x2f
+000000b7 defe                MOVIA    0x1
+000000b8 ff4f                MOVAR    0x30
+000000b9 ff03                MOVAR    0x7c
+000000ba ded1                MOVIA    0x2e
+000000bb ff04                MOVAR    0x7b
+000000bc defe                MOVIA    0x1
+000000bd d57c                LCALL    0x283; _SET_LIGHT_PWM=0x283
+main.o:_02326_DS_:
+000000be feba                MOVR     0x45, ToAcc
+000000bf ff2d                MOVAR    0x52
+000000c0 c732                LGOTO    0xcd; main.o:_02342_DS_=0xcd
+main.o:_02335_DS_:
+000000c1 deff                MOVIA    0x0
+000000c2 d731                LCALL    0xce; _ON_LONG_state_function=0xce
+000000c3 c732                LGOTO    0xcd; main.o:_02342_DS_=0xcd
+main.o:_02336_DS_:
+000000c4 defc                MOVIA    0x3
+000000c5 ff4c                MOVAR    0x33
+000000c6 fd32                CLRR     0x4d
+000000c7 d3dd                LCALL    0x422; _key_power_off=0x422
+000000c8 fd2f                CLRR     0x50
+000000c9 fd30                CLRR     0x4f
+000000ca fd3b                CLRR     0x44
+000000cb fd3a                CLRR     0x45
+000000cc fd38                CLRR     0x47
+main.o:_02342_DS_:
+000000cd ffef                RET
+_ON_LONG_state_function:
+000000ce ff54                MOVAR    0x2b
+000000cf feb6                MOVR     0x49, ToAcc
+000000d0 dbfd                XORIA    0x2
+000000d1 f2fc                BTRSC    STATUS, Z
+000000d2 c724                LGOTO    0xdb; main.o:_02490_DS_=0xdb
+000000d3 feb6                MOVR     0x49, ToAcc
+000000d4 dbfc                XORIA    0x3
+000000d5 f2fc                BTRSC    STATUS, Z
+000000d6 c724                LGOTO    0xdb; main.o:_02490_DS_=0xdb
+000000d7 feb6                MOVR     0x49, ToAcc
+000000d8 dbfb                XORIA    0x4
+000000d9 f6fc                BTRSS    STATUS, Z
+000000da c71d                LGOTO    0xe2; main.o:_02491_DS_=0xe2
+main.o:_02490_DS_:
+000000db d3dd                LCALL    0x422; _key_power_off=0x422
+000000dc feb8                MOVR     0x47, ToAcc
+000000dd f6fc                BTRSS    STATUS, Z
+000000de c71d                LGOTO    0xe2; main.o:_02491_DS_=0xe2
+000000df defe                MOVIA    0x1
+000000e0 ff38                MOVAR    0x47
+000000e1 d52c                LCALL    0x2d3; _read_LVD=0x2d3
+main.o:_02491_DS_:
+000000e2 feac                MOVR     0x53, ToAcc
+000000e3 f6fc                BTRSS    STATUS, Z
+000000e4 c69d                LGOTO    0x162; main.o:_02517_DS_=0x162
+000000e5 feb6                MOVR     0x49, ToAcc
+000000e6 dbfd                XORIA    0x2
+000000e7 f6fc                BTRSS    STATUS, Z
+000000e8 c706                LGOTO    0xf9; main.o:_02515_DS_=0xf9
+000000e9 e3f9                BCR      PORTB, PB0
+000000ea fed4                MOVR     0x2b, ToAcc
+000000eb f6fc                BTRSS    STATUS, Z
+000000ec c70e                LGOTO    0xf1; main.o:_02496_DS_=0xf1
+000000ed feae                MOVR     0x51, ToAcc
+000000ee dbfd                XORIA    0x2
+000000ef f2fc                BTRSC    STATUS, Z
+000000f0 c70a                LGOTO    0xf5; main.o:_02497_DS_=0xf5
+main.o:_02496_DS_:
+000000f1 defe                MOVIA    0x1
+000000f2 ff3b                MOVAR    0x44
+000000f3 e6f9                BSR      PORTB, PB2
+000000f4 c69d                LGOTO    0x162; main.o:_02517_DS_=0x162
+main.o:_02497_DS_:
+000000f5 defd                MOVIA    0x2
+000000f6 ff3b                MOVAR    0x44
+000000f7 d3ef                LCALL    0x410; _SET_Green_IR_flash=0x410
+000000f8 c69d                LGOTO    0x162; main.o:_02517_DS_=0x162
+main.o:_02515_DS_:
+000000f9 feb6                MOVR     0x49, ToAcc
+000000fa dbfc                XORIA    0x3
+000000fb f6fc                BTRSS    STATUS, Z
+000000fc c6ce                LGOTO    0x131; main.o:_02512_DS_=0x131
+000000fd fed4                MOVR     0x2b, ToAcc
+000000fe f6fc                BTRSS    STATUS, Z
+000000ff c6fb                LGOTO    0x104; main.o:_02500_DS_=0x104
+00000100 feae                MOVR     0x51, ToAcc
+00000101 dbfd                XORIA    0x2
+00000102 f2fc                BTRSC    STATUS, Z
+00000103 c6e7                LGOTO    0x118; main.o:_02501_DS_=0x118
+main.o:_02500_DS_:
+00000104 defe                MOVIA    0x1
+00000105 ff3a                MOVAR    0x45
+00000106 ded1                MOVIA    0x2e
+00000107 ff50                MOVAR    0x2f
+00000108 defe                MOVIA    0x1
+00000109 ff4f                MOVAR    0x30
+0000010a ff03                MOVAR    0x7c
+0000010b ded1                MOVIA    0x2e
+0000010c ff04                MOVAR    0x7b
+0000010d defe                MOVIA    0x1
+0000010e d57c                LCALL    0x283; _SET_LIGHT_PWM=0x283
+0000010f defb                MOVIA    0x4
+00000110 ff04                MOVAR    0x7b
+00000111 deff                MOVIA    0x0
+00000112 d422                LCALL    0x3dd; _delay_ms=0x3dd
+00000113 defe                MOVIA    0x1
+00000114 ff3b                MOVAR    0x44
+00000115 e3f9                BCR      PORTB, PB0
+00000116 e6f9                BSR      PORTB, PB2
+00000117 c69d                LGOTO    0x162; main.o:_02517_DS_=0x162
+main.o:_02501_DS_:
+00000118 defb                MOVIA    0x4
+00000119 ff3a                MOVAR    0x45
+0000011a defd                MOVIA    0x2
+0000011b ff3b                MOVAR    0x44
+0000011c dea5                MOVIA    0x5a
+0000011d ff50                MOVAR    0x2f
+0000011e defd                MOVIA    0x2
+0000011f ff4f                MOVAR    0x30
+00000120 defe                MOVIA    0x1
+00000121 ff03                MOVAR    0x7c
+00000122 dea5                MOVIA    0x5a
+00000123 ff04                MOVAR    0x7b
+00000124 defd                MOVIA    0x2
+00000125 d57c                LCALL    0x283; _SET_LIGHT_PWM=0x283
+00000126 defb                MOVIA    0x4
+00000127 ff04                MOVAR    0x7b
+00000128 deff                MOVIA    0x0
+00000129 d422                LCALL    0x3dd; _delay_ms=0x3dd
+0000012a defb                MOVIA    0x4
+0000012b ff04                MOVAR    0x7b
+0000012c deff                MOVIA    0x0
+0000012d d422                LCALL    0x3dd; _delay_ms=0x3dd
+0000012e e3f9                BCR      PORTB, PB0
+0000012f e6f9                BSR      PORTB, PB2
+00000130 c69d                LGOTO    0x162; main.o:_02517_DS_=0x162
+main.o:_02512_DS_:
+00000131 feb6                MOVR     0x49, ToAcc
+00000132 dbfb                XORIA    0x4
+00000133 f6fc                BTRSS    STATUS, Z
+00000134 c6a6                LGOTO    0x159; main.o:_02509_DS_=0x159
+00000135 fed4                MOVR     0x2b, ToAcc
+00000136 f6fc                BTRSS    STATUS, Z
+00000137 c6c3                LGOTO    0x13c; main.o:_02504_DS_=0x13c
+00000138 fead                MOVR     0x52, ToAcc
+00000139 dbfb                XORIA    0x4
+0000013a f2fc                BTRSC    STATUS, Z
+0000013b c6b7                LGOTO    0x148; main.o:_02505_DS_=0x148
+main.o:_02504_DS_:
+0000013c defe                MOVIA    0x1
+0000013d ff3a                MOVAR    0x45
+0000013e ded1                MOVIA    0x2e
+0000013f ff50                MOVAR    0x2f
+00000140 defe                MOVIA    0x1
+00000141 ff4f                MOVAR    0x30
+00000142 ff03                MOVAR    0x7c
+00000143 ded1                MOVIA    0x2e
+00000144 ff04                MOVAR    0x7b
+00000145 defe                MOVIA    0x1
+00000146 d57c                LCALL    0x283; _SET_LIGHT_PWM=0x283
+00000147 c69d                LGOTO    0x162; main.o:_02517_DS_=0x162
+main.o:_02505_DS_:
+00000148 defb                MOVIA    0x4
+00000149 ff3a                MOVAR    0x45
+0000014a dea5                MOVIA    0x5a
+0000014b ff50                MOVAR    0x2f
+0000014c defd                MOVIA    0x2
+0000014d ff4f                MOVAR    0x30
+0000014e defe                MOVIA    0x1
+0000014f ff03                MOVAR    0x7c
+00000150 dea5                MOVIA    0x5a
+00000151 ff04                MOVAR    0x7b
+00000152 defd                MOVIA    0x2
+00000153 d57c                LCALL    0x283; _SET_LIGHT_PWM=0x283
+00000154 defb                MOVIA    0x4
+00000155 ff04                MOVAR    0x7b
+00000156 deff                MOVIA    0x0
+00000157 d422                LCALL    0x3dd; _delay_ms=0x3dd
+00000158 c69d                LGOTO    0x162; main.o:_02517_DS_=0x162
+main.o:_02509_DS_:
+00000159 defc                MOVIA    0x3
+0000015a ff4c                MOVAR    0x33
+0000015b fd32                CLRR     0x4d
+0000015c d3dd                LCALL    0x422; _key_power_off=0x422
+0000015d fd2f                CLRR     0x50
+0000015e fd30                CLRR     0x4f
+0000015f fd3b                CLRR     0x44
+00000160 fd3a                CLRR     0x45
+00000161 fd38                CLRR     0x47
+main.o:_02517_DS_:
+00000162 ffef                RET
+_isr:
+main.o:__sdcc_interrupt:
+00000163 ff02                MOVAR    0x7d
+00000164 eafc                SWAPR    STATUS, ToAcc
+00000165 fd7c                CLRR     STATUS
+00000166 ff01                MOVAR    0x7e
+00000167 fef5                MOVR     PCHBUF, ToAcc
+00000168 fd75                CLRR     PCHBUF
+00000169 ff00                MOVAR    0x7f
+0000016a fefb                MOVR     FSR, ToAcc
+0000016b ff53                MOVAR    0x2c
+0000016c fe84                MOVR     0x7b, ToAcc
+0000016d ff52                MOVAR    0x2d
+0000016e fe83                MOVR     0x7c, ToAcc
+0000016f ff51                MOVAR    0x2e
+00000170 f7f0                BTRSS    INTF, T0IF
+00000171 c643                LGOTO    0x1bc; main.o:_02080_DS_=0x1bc
+00000172 de7a                MOVIA    0x85
+00000173 ff7e                MOVAR    TMR0
+00000174 fa4e                INCR     0x31, ToReg
+00000175 defa                MOVIA    0x5
+00000176 fbce                SUBAR    0x31, ToAcc
+00000177 f7fc                BTRSS    STATUS, C
+00000178 c645                LGOTO    0x1ba; main.o:_02078_DS_=0x1ba
+00000179 fd4e                CLRR     0x31
+0000017a d3d3                LCALL    0x42c; _key_scan=0x42c
+0000017b feb9                MOVR     0x46, ToAcc
+0000017c f2fc                BTRSC    STATUS, Z
+0000017d c664                LGOTO    0x19b; main.o:_02061_DS_=0x19b
+0000017e febb                MOVR     0x44, ToAcc
+0000017f f6fc                BTRSS    STATUS, Z
+00000180 c67b                LGOTO    0x184; main.o:_02060_DS_=0x184
+00000181 feba                MOVR     0x45, ToAcc
+00000182 f2fc                BTRSC    STATUS, Z
+00000183 c664                LGOTO    0x19b; main.o:_02061_DS_=0x19b
+main.o:_02060_DS_:
+00000184 fa4b                INCR     0x34, ToReg
+00000185 de9b                MOVIA    0x64
+00000186 fbcb                SUBAR    0x34, ToAcc
+00000187 f7fc                BTRSS    STATUS, C
+00000188 c664                LGOTO    0x19b; main.o:_02061_DS_=0x19b
+00000189 fd4b                CLRR     0x34
+0000018a fd5b                CLRR     0x24
+0000018b f2fa                BTRSC    PORTA, PA2
+0000018c fa5b                INCR     0x24, ToReg
+0000018d fedb                MOVR     0x24, ToAcc
+0000018e deff                MOVIA    0x0
+0000018f f2fc                BTRSC    STATUS, Z
+00000190 defe                MOVIA    0x1
+00000191 ff5a                MOVAR    0x25
+00000192 fd5b                CLRR     0x24
+00000193 f7da                BTRSS    0x25, 0x0
+00000194 c669                LGOTO    0x196; main.o:_00001_DS_=0x196
+00000195 fa5b                INCR     0x24, ToReg
+main.o:_00001_DS_:
+00000196 ecdb                RRR      0x24, ToAcc
+00000197 f7fc                BTRSS    STATUS, C
+00000198 e2fa                BCR      PORTA, PA2
+00000199 f3fc                BTRSC    STATUS, C
+0000019a e6fa                BSR      PORTA, PA2
+main.o:_02061_DS_:
+0000019b fa4d                INCR     0x32, ToReg
+0000019c de37                MOVIA    0xc8
+0000019d fbcd                SUBAR    0x32, ToAcc
+0000019e f7fc                BTRSS    STATUS, C
+0000019f c645                LGOTO    0x1ba; main.o:_02078_DS_=0x1ba
+000001a0 fd4d                CLRR     0x32
+000001a1 d3d0                LCALL    0x42f; _IR2_Switch=0x42f
+000001a2 febb                MOVR     0x44, ToAcc
+000001a3 f6fc                BTRSS    STATUS, Z
+000001a4 c657                LGOTO    0x1a8; main.o:_02066_DS_=0x1a8
+000001a5 feba                MOVR     0x45, ToAcc
+000001a6 f2fc                BTRSC    STATUS, Z
+000001a7 c64f                LGOTO    0x1b0; main.o:_02067_DS_=0x1b0
+main.o:_02066_DS_:
+000001a8 fa4a                INCR     0x35, ToReg
+000001a9 deeb                MOVIA    0x14
+000001aa fbca                SUBAR    0x35, ToAcc
+000001ab f7fc                BTRSS    STATUS, C
+000001ac c64f                LGOTO    0x1b0; main.o:_02067_DS_=0x1b0
+000001ad fd4a                CLRR     0x35
+000001ae defe                MOVIA    0x1
+000001af ff2b                MOVAR    0x54
+main.o:_02067_DS_:
+000001b0 fecc                MOVR     0x33, ToAcc
+000001b1 f2fc                BTRSC    STATUS, Z
+000001b2 c645                LGOTO    0x1ba; main.o:_02078_DS_=0x1ba
+000001b3 e84c                DECRSZ   0x33, ToReg
+000001b4 c645                LGOTO    0x1ba; main.o:_02078_DS_=0x1ba
+000001b5 feb2                MOVR     0x4d, ToAcc
+000001b6 f6fc                BTRSS    STATUS, Z
+000001b7 c645                LGOTO    0x1ba; main.o:_02078_DS_=0x1ba
+000001b8 defe                MOVIA    0x1
+000001b9 ff37                MOVAR    0x48
+main.o:_02078_DS_:
+000001ba de01                MOVIA    0xfe
+000001bb ff70                MOVAR    INTF
+main.o:_02080_DS_:
+000001bc f770                BTRSS    INTF, PABIF
+000001bd c63e                LGOTO    0x1c1; main.o:_02083_DS_=0x1c1
+000001be de02                MOVIA    0xfd
+000001bf ff70                MOVAR    INTF
+000001c0 d3d3                LCALL    0x42c; _key_scan=0x42c
+main.o:_02083_DS_:
+000001c1 fed1                MOVR     0x2e, ToAcc
+000001c2 ff03                MOVAR    0x7c
+000001c3 fed2                MOVR     0x2d, ToAcc
+000001c4 ff04                MOVAR    0x7b
+000001c5 fed3                MOVR     0x2c, ToAcc
+000001c6 ff7b                MOVAR    FSR
+000001c7 fe80                MOVR     0x7f, ToAcc
+000001c8 ff75                MOVAR    PCHBUF
+000001c9 fd7c                CLRR     STATUS
+000001ca ea81                SWAPR    0x7e, ToAcc
+000001cb ff7c                MOVAR    STATUS
+000001cc ea02                SWAPR    0x7d, ToReg
+000001cd ea82                SWAPR    0x7d, ToAcc
+main.o:END_OF_INTERRUPT:
+000001ce ffee                RETIE
+_key3_scan:
+000001cf f07a                BTRSC    PORTA, PA7
+000001d0 c62b                LGOTO    0x1d4; main.o:_02142_DS_=0x1d4
+000001d1 defd                MOVIA    0x2
+000001d2 ff35                MOVAR    0x4a
+000001d3 c61f                LGOTO    0x1e0; main.o:_02143_DS_=0x1e0
+main.o:_02142_DS_:
+000001d4 f1fa                BTRSC    PORTA, PA4
+000001d5 c626                LGOTO    0x1d9; main.o:_02139_DS_=0x1d9
+000001d6 defb                MOVIA    0x4
+000001d7 ff35                MOVAR    0x4a
+000001d8 c61f                LGOTO    0x1e0; main.o:_02143_DS_=0x1e0
+main.o:_02139_DS_:
+000001d9 f17a                BTRSC    PORTA, PA5
+000001da c621                LGOTO    0x1de; main.o:_02136_DS_=0x1de
+000001db def7                MOVIA    0x8
+000001dc ff35                MOVAR    0x4a
+000001dd c61f                LGOTO    0x1e0; main.o:_02143_DS_=0x1e0
+main.o:_02136_DS_:
+000001de defe                MOVIA    0x1
+000001df ff35                MOVAR    0x4a
+main.o:_02143_DS_:
+000001e0 feb4                MOVR     0x4b, ToAcc
+000001e1 edb5                XORAR    0x4a, ToAcc
+000001e2 f6fc                BTRSS    STATUS, Z
+000001e3 c618                LGOTO    0x1e7; main.o:_02145_DS_=0x1e7
+000001e4 fd42                CLRR     0x3d
+000001e5 fd40                CLRR     0x3f
+000001e6 c616                LGOTO    0x1e9; main.o:_02146_DS_=0x1e9
+main.o:_02145_DS_:
+000001e7 defe                MOVIA    0x1
+000001e8 ff40                MOVAR    0x3f
+main.o:_02146_DS_:
+000001e9 fec0                MOVR     0x3f, ToAcc
+000001ea dbfe                XORIA    0x1
+000001eb f6fc                BTRSS    STATUS, Z
+000001ec c5d0                LGOTO    0x22f; main.o:_02169_DS_=0x22f
+000001ed fa42                INCR     0x3d, ToReg
+000001ee defc                MOVIA    0x3
+000001ef fbc2                SUBAR    0x3d, ToAcc
+000001f0 f7fc                BTRSS    STATUS, C
+000001f1 c5e8                LGOTO    0x217; main.o:_02164_DS_=0x217
+000001f2 feb5                MOVR     0x4a, ToAcc
+000001f3 dbfe                XORIA    0x1
+000001f4 f2fc                BTRSC    STATUS, Z
+000001f5 c5e8                LGOTO    0x217; main.o:_02164_DS_=0x217
+000001f6 fd42                CLRR     0x3d
+000001f7 fd40                CLRR     0x3f
+000001f8 f07a                BTRSC    PORTA, PA7
+000001f9 c602                LGOTO    0x1fd; main.o:_02153_DS_=0x1fd
+000001fa defd                MOVIA    0x2
+000001fb ff36                MOVAR    0x49
+000001fc c5f9                LGOTO    0x206; main.o:_02154_DS_=0x206
+main.o:_02153_DS_:
+000001fd f1fa                BTRSC    PORTA, PA4
+000001fe c5fd                LGOTO    0x202; main.o:_02150_DS_=0x202
+000001ff defc                MOVIA    0x3
+00000200 ff36                MOVAR    0x49
+00000201 c5f9                LGOTO    0x206; main.o:_02154_DS_=0x206
+main.o:_02150_DS_:
+00000202 f17a                BTRSC    PORTA, PA5
+00000203 c5f9                LGOTO    0x206; main.o:_02154_DS_=0x206
+00000204 defb                MOVIA    0x4
+00000205 ff36                MOVAR    0x49
+main.o:_02154_DS_:
+00000206 feb5                MOVR     0x4a, ToAcc
+00000207 ff34                MOVAR    0x4b
+00000208 defe                MOVIA    0x1
+00000209 ff33                MOVAR    0x4c
+0000020a feb2                MOVR     0x4d, ToAcc
+0000020b dbfd                XORIA    0x2
+0000020c f6fc                BTRSS    STATUS, Z
+0000020d c5d0                LGOTO    0x22f; main.o:_02169_DS_=0x22f
+0000020e feb6                MOVR     0x49, ToAcc
+0000020f dbfe                XORIA    0x1
+00000210 f2fc                BTRSC    STATUS, Z
+00000211 c5d0                LGOTO    0x22f; main.o:_02169_DS_=0x22f
+00000212 defe                MOVIA    0x1
+00000213 ff32                MOVAR    0x4d
+00000214 fd2f                CLRR     0x50
+00000215 fd30                CLRR     0x4f
+00000216 c5d0                LGOTO    0x22f; main.o:_02169_DS_=0x22f
+main.o:_02164_DS_:
+00000217 decd                MOVIA    0x32
+00000218 fbc2                SUBAR    0x3d, ToAcc
+00000219 f7fc                BTRSS    STATUS, C
+0000021a c5d0                LGOTO    0x22f; main.o:_02169_DS_=0x22f
+0000021b feb5                MOVR     0x4a, ToAcc
+0000021c dbfe                XORIA    0x1
+0000021d f6fc                BTRSS    STATUS, Z
+0000021e c5d0                LGOTO    0x22f; main.o:_02169_DS_=0x22f
+0000021f fd42                CLRR     0x3d
+00000220 fd40                CLRR     0x3f
+00000221 defe                MOVIA    0x1
+00000222 ff36                MOVAR    0x49
+00000223 feb5                MOVR     0x4a, ToAcc
+00000224 ff34                MOVAR    0x4b
+00000225 defe                MOVIA    0x1
+00000226 ff33                MOVAR    0x4c
+00000227 feb2                MOVR     0x4d, ToAcc
+00000228 dbfd                XORIA    0x2
+00000229 f6fc                BTRSS    STATUS, Z
+0000022a c5d0                LGOTO    0x22f; main.o:_02169_DS_=0x22f
+0000022b defe                MOVIA    0x1
+0000022c ff32                MOVAR    0x4d
+0000022d fd2f                CLRR     0x50
+0000022e fd30                CLRR     0x4f
+main.o:_02169_DS_:
+0000022f ffef                RET
+_key2_scan:
+00000230 fd59                CLRR     0x26
+00000231 f3fa                BTRSC    PORTA, PA0
+00000232 fa59                INCR     0x26, ToReg
+00000233 fed9                MOVR     0x26, ToAcc
+00000234 dbfe                XORIA    0x1
+00000235 f6fc                BTRSS    STATUS, Z
+00000236 c5b3                LGOTO    0x24c; main.o:_02128_DS_=0x24c
+00000237 fd47                CLRR     0x38
+00000238 fd49                CLRR     0x36
+00000239 fec6                MOVR     0x39, ToAcc
+0000023a f2fc                BTRSC    STATUS, Z
+0000023b c5ba                LGOTO    0x245; main.o:_02109_DS_=0x245
+0000023c fa44                INCR     0x3b, ToReg
+0000023d decd                MOVIA    0x32
+0000023e fbc4                SUBAR    0x3b, ToAcc
+0000023f f7fc                BTRSS    STATUS, C
+00000240 c57d                LGOTO    0x282; main.o:_02130_DS_=0x282
+00000241 fd44                CLRR     0x3b
+00000242 fd43                CLRR     0x3c
+00000243 fd46                CLRR     0x39
+00000244 c57d                LGOTO    0x282; main.o:_02130_DS_=0x282
+main.o:_02109_DS_:
+00000245 fec5                MOVR     0x3a, ToAcc
+00000246 f2fc                BTRSC    STATUS, Z
+00000247 c57d                LGOTO    0x282; main.o:_02130_DS_=0x282
+00000248 fd45                CLRR     0x3a
+00000249 defb                MOVIA    0x4
+0000024a ff48                MOVAR    0x37
+0000024b c57d                LGOTO    0x282; main.o:_02130_DS_=0x282
+main.o:_02128_DS_:
+0000024c fec7                MOVR     0x38, ToAcc
+0000024d f6fc                BTRSS    STATUS, Z
+0000024e c591                LGOTO    0x26e; main.o:_02125_DS_=0x26e
+0000024f fa49                INCR     0x36, ToReg
+00000250 defc                MOVIA    0x3
+00000251 fbc9                SUBAR    0x36, ToAcc
+00000252 f7fc                BTRSS    STATUS, C
+00000253 c57d                LGOTO    0x282; main.o:_02130_DS_=0x282
+00000254 fd49                CLRR     0x36
+00000255 fd44                CLRR     0x3b
+00000256 defe                MOVIA    0x1
+00000257 ff47                MOVAR    0x38
+00000258 ff46                MOVAR    0x39
+00000259 fd45                CLRR     0x3a
+0000025a fa43                INCR     0x3c, ToReg
+0000025b fec3                MOVR     0x3c, ToAcc
+0000025c dbfe                XORIA    0x1
+0000025d f6fc                BTRSS    STATUS, Z
+0000025e c599                LGOTO    0x266; main.o:_02114_DS_=0x266
+0000025f defe                MOVIA    0x1
+00000260 ff48                MOVAR    0x37
+00000261 febb                MOVR     0x44, ToAcc
+00000262 ff2e                MOVAR    0x51
+00000263 feba                MOVR     0x45, ToAcc
+00000264 ff2d                MOVAR    0x52
+00000265 c57d                LGOTO    0x282; main.o:_02130_DS_=0x282
+main.o:_02114_DS_:
+00000266 fec3                MOVR     0x3c, ToAcc
+00000267 dbfd                XORIA    0x2
+00000268 f6fc                BTRSS    STATUS, Z
+00000269 c57d                LGOTO    0x282; main.o:_02130_DS_=0x282
+0000026a defc                MOVIA    0x3
+0000026b ff48                MOVAR    0x37
+0000026c fd43                CLRR     0x3c
+0000026d c57d                LGOTO    0x282; main.o:_02130_DS_=0x282
+main.o:_02125_DS_:
+0000026e dec3                MOVIA    0x3c
+0000026f fbc9                SUBAR    0x36, ToAcc
+00000270 f3fc                BTRSC    STATUS, C
+00000271 c588                LGOTO    0x277; main.o:_02121_DS_=0x277
+00000272 fec5                MOVR     0x3a, ToAcc
+00000273 f6fc                BTRSS    STATUS, Z
+00000274 c588                LGOTO    0x277; main.o:_02121_DS_=0x277
+00000275 fa49                INCR     0x36, ToReg
+00000276 c57d                LGOTO    0x282; main.o:_02130_DS_=0x282
+main.o:_02121_DS_:
+00000277 fec5                MOVR     0x3a, ToAcc
+00000278 f6fc                BTRSS    STATUS, Z
+00000279 c57d                LGOTO    0x282; main.o:_02130_DS_=0x282
+0000027a defd                MOVIA    0x2
+0000027b ff48                MOVAR    0x37
+0000027c fd49                CLRR     0x36
+0000027d fd44                CLRR     0x3b
+0000027e defe                MOVIA    0x1
+0000027f ff47                MOVAR    0x38
+00000280 fd46                CLRR     0x39
+00000281 fd43                CLRR     0x3c
+main.o:_02130_DS_:
+00000282 ffef                RET
+_SET_LIGHT_PWM:
+00000283 ff57                MOVAR    0x28
+00000284 fe84                MOVR     0x7b, ToAcc
+00000285 ff58                MOVAR    0x27
+00000286 fe83                MOVR     0x7c, ToAcc
+00000287 ff56                MOVAR    0x29
+00000288 deff                MOVIA    0x0
+00000289 fbd8                SUBAR    0x27, ToAcc
+0000028a defb                MOVIA    0x4
+0000028b cad7                SBCAR    0x28, ToAcc
+0000028c f7fc                BTRSS    STATUS, C
+0000028d c56d                LGOTO    0x292; main.o:_02444_DS_=0x292
+0000028e de00                MOVIA    0xff
+0000028f ff58                MOVAR    0x27
+00000290 defc                MOVIA    0x3
+00000291 ff57                MOVAR    0x28
+main.o:_02444_DS_:
+00000292 deff                MOVIA    0x0
+00000293 fbd8                SUBAR    0x27, ToAcc
+00000294 defe                MOVIA    0x1
+00000295 cad7                SBCAR    0x28, ToAcc
+00000296 f3fc                BTRSC    STATUS, C
+00000297 c560                LGOTO    0x29f; main.o:_02454_DS_=0x29f
+00000298 decf                MOVIA    0x30
+00000299 ff66                MOVAR    TMRH
+0000029a de15                MOVIA    0xea
+0000029b ffbf                SFUN     TMR1
+0000029c fed8                MOVR     0x27, ToAcc
+0000029d ffbc                SFUN     PWM1DUTY
+0000029e c534                LGOTO    0x2cb; main.o:_02455_DS_=0x2cb
+main.o:_02454_DS_:
+0000029f deff                MOVIA    0x0
+000002a0 fbd8                SUBAR    0x27, ToAcc
+000002a1 defe                MOVIA    0x1
+000002a2 cad7                SBCAR    0x28, ToAcc
+000002a3 f7fc                BTRSS    STATUS, C
+000002a4 c54d                LGOTO    0x2b2; main.o:_02450_DS_=0x2b2
+000002a5 deff                MOVIA    0x0
+000002a6 fbd8                SUBAR    0x27, ToAcc
+000002a7 defd                MOVIA    0x2
+000002a8 cad7                SBCAR    0x28, ToAcc
+000002a9 f3fc                BTRSC    STATUS, C
+000002aa c54d                LGOTO    0x2b2; main.o:_02450_DS_=0x2b2
+000002ab dece                MOVIA    0x31
+000002ac ff66                MOVAR    TMRH
+000002ad de15                MOVIA    0xea
+000002ae ffbf                SFUN     TMR1
+000002af fed8                MOVR     0x27, ToAcc
+000002b0 ffbc                SFUN     PWM1DUTY
+000002b1 c534                LGOTO    0x2cb; main.o:_02455_DS_=0x2cb
+main.o:_02450_DS_:
+000002b2 deff                MOVIA    0x0
+000002b3 fbd8                SUBAR    0x27, ToAcc
+000002b4 defd                MOVIA    0x2
+000002b5 cad7                SBCAR    0x28, ToAcc
+000002b6 f7fc                BTRSS    STATUS, C
+000002b7 c53a                LGOTO    0x2c5; main.o:_02446_DS_=0x2c5
+000002b8 deff                MOVIA    0x0
+000002b9 fbd8                SUBAR    0x27, ToAcc
+000002ba defc                MOVIA    0x3
+000002bb cad7                SBCAR    0x28, ToAcc
+000002bc f3fc                BTRSC    STATUS, C
+000002bd c53a                LGOTO    0x2c5; main.o:_02446_DS_=0x2c5
+000002be decd                MOVIA    0x32
+000002bf ff66                MOVAR    TMRH
+000002c0 de15                MOVIA    0xea
+000002c1 ffbf                SFUN     TMR1
+000002c2 fed8                MOVR     0x27, ToAcc
+000002c3 ffbc                SFUN     PWM1DUTY
+000002c4 c534                LGOTO    0x2cb; main.o:_02455_DS_=0x2cb
+main.o:_02446_DS_:
+000002c5 decc                MOVIA    0x33
+000002c6 ff66                MOVAR    TMRH
+000002c7 de15                MOVIA    0xea
+000002c8 ffbf                SFUN     TMR1
+000002c9 fed8                MOVR     0x27, ToAcc
+000002ca ffbc                SFUN     PWM1DUTY
+main.o:_02455_DS_:
+000002cb fed6                MOVR     0x29, ToAcc
+000002cc f2fc                BTRSC    STATUS, Z
+000002cd c52d                LGOTO    0x2d2; main.o:_02458_DS_=0x2d2
+000002ce def7                MOVIA    0x8
+000002cf ffbd                SFUN     T1CR2
+000002d0 de7c                MOVIA    0x83
+000002d1 ffbe                SFUN     T1CR1
+main.o:_02458_DS_:
+000002d2 ffef                RET
+_read_LVD:
+000002d3 e177                BCR      PCON, LVDEN
+000002d4 ffe0                IOSTR    PCON1
+000002d5 ff55                MOVAR    0x2a
+000002d6 de1c                MOVIA    0xe3
+000002d7 ef55                ANDAR    0x2a, ToReg
+000002d8 fed5                MOVR     0x2a, ToAcc
+000002d9 fff0                IOST     PCON1
+000002da ffe0                IOSTR    PCON1
+000002db ff55                MOVAR    0x2a
+000002dc def3                MOVIA    0xc
+000002dd ee55                IORAR    0x2a, ToReg
+000002de fed5                MOVR     0x2a, ToAcc
+000002df fff0                IOST     PCON1
+000002e0 e577                BSR      PCON, LVDEN
+000002e1 defd                MOVIA    0x2
+000002e2 ff04                MOVAR    0x7b
+000002e3 deff                MOVIA    0x0
+000002e4 d422                LCALL    0x3dd; _delay_ms=0x3dd
+000002e5 ffe0                IOSTR    PCON1
+000002e6 ff55                MOVAR    0x2a
+000002e7 f4d5                BTRSS    0x2a, 0x6
+000002e8 c514                LGOTO    0x2eb; main.o:_02478_DS_=0x2eb
+000002e9 fd2c                CLRR     0x53
+000002ea c4fe                LGOTO    0x301; main.o:_02479_DS_=0x301
+main.o:_02478_DS_:
+000002eb defe                MOVIA    0x1
+000002ec ff2c                MOVAR    0x53
+000002ed defc                MOVIA    0x3
+000002ee ff4c                MOVAR    0x33
+000002ef feb2                MOVR     0x4d, ToAcc
+000002f0 f2fc                BTRSC    STATUS, Z
+000002f1 c4ff                LGOTO    0x300; main.o:_02476_DS_=0x300
+000002f2 fd32                CLRR     0x4d
+000002f3 defe                MOVIA    0x1
+000002f4 ff36                MOVAR    0x49
+000002f5 d3fa                LCALL    0x405; _Turn_off_light_PWM=0x405
+000002f6 d405                LCALL    0x3fa; _Turn_off_GIR_PWM=0x3fa
+000002f7 e279                BCR      PORTB, PB3
+000002f8 e7f9                BSR      PORTB, PB0
+000002f9 e2f9                BCR      PORTB, PB2
+000002fa e6fa                BSR      PORTA, PA2
+000002fb fd2f                CLRR     0x50
+000002fc fd30                CLRR     0x4f
+000002fd fd3b                CLRR     0x44
+000002fe fd3a                CLRR     0x45
+000002ff fd38                CLRR     0x47
+main.o:_02476_DS_:
+00000300 c4e1                LGOTO    0x31e; main.o:_02483_DS_=0x31e
+main.o:_02479_DS_:
+00000301 e177                BCR      PCON, LVDEN
+00000302 ffe0                IOSTR    PCON1
+00000303 ff55                MOVAR    0x2a
+00000304 de1c                MOVIA    0xe3
+00000305 ef55                ANDAR    0x2a, ToReg
+00000306 fed5                MOVR     0x2a, ToAcc
+00000307 fff0                IOST     PCON1
+00000308 ffe0                IOSTR    PCON1
+00000309 ff55                MOVAR    0x2a
+0000030a e5d5                BSR      0x2a, 0x4
+0000030b fed5                MOVR     0x2a, ToAcc
+0000030c fff0                IOST     PCON1
+0000030d e577                BSR      PCON, LVDEN
+0000030e defd                MOVIA    0x2
+0000030f ff04                MOVAR    0x7b
+00000310 deff                MOVIA    0x0
+00000311 d422                LCALL    0x3dd; _delay_ms=0x3dd
+00000312 ffe0                IOSTR    PCON1
+00000313 ff55                MOVAR    0x2a
+00000314 f4d5                BTRSS    0x2a, 0x6
+00000315 c4e6                LGOTO    0x319; main.o:_02481_DS_=0x319
+00000316 fd39                CLRR     0x46
+00000317 e6fa                BSR      PORTA, PA2
+00000318 c4e2                LGOTO    0x31d; main.o:_02482_DS_=0x31d
+main.o:_02481_DS_:
+00000319 fd4b                CLRR     0x34
+0000031a defe                MOVIA    0x1
+0000031b ff39                MOVAR    0x46
+0000031c e2fa                BCR      PORTA, PA2
+main.o:_02482_DS_:
+0000031d fd4a                CLRR     0x35
+main.o:_02483_DS_:
+0000031e ffef                RET
+_key2_function:
+0000031f fec8                MOVR     0x37, ToAcc
+00000320 dbfe                XORIA    0x1
+00000321 f2fc                BTRSC    STATUS, Z
+00000322 c4cf                LGOTO    0x330; main.o:_02241_DS_=0x330
+00000323 fec8                MOVR     0x37, ToAcc
+00000324 dbfd                XORIA    0x2
+00000325 f2fc                BTRSC    STATUS, Z
+00000326 c4b6                LGOTO    0x349; main.o:_02249_DS_=0x349
+00000327 fec8                MOVR     0x37, ToAcc
+00000328 dbfc                XORIA    0x3
+00000329 f2fc                BTRSC    STATUS, Z
+0000032a c4c4                LGOTO    0x33b; main.o:_02245_DS_=0x33b
+0000032b fec8                MOVR     0x37, ToAcc
+0000032c dbfb                XORIA    0x4
+0000032d f2fc                BTRSC    STATUS, Z
+0000032e c4a6                LGOTO    0x359; main.o:_02255_DS_=0x359
+0000032f c4a1                LGOTO    0x35e; main.o:_02258_DS_=0x35e
+main.o:_02241_DS_:
+00000330 fd48                CLRR     0x37
+00000331 feb2                MOVR     0x4d, ToAcc
+00000332 f2fc                BTRSC    STATUS, Z
+00000333 c4c9                LGOTO    0x336; main.o:_02243_DS_=0x336
+00000334 fd32                CLRR     0x4d
+00000335 c4c7                LGOTO    0x338; main.o:_02244_DS_=0x338
+main.o:_02243_DS_:
+00000336 defe                MOVIA    0x1
+00000337 ff32                MOVAR    0x4d
+main.o:_02244_DS_:
+00000338 defe                MOVIA    0x1
+00000339 ff31                MOVAR    0x4e
+0000033a c4a1                LGOTO    0x35e; main.o:_02258_DS_=0x35e
+main.o:_02245_DS_:
+0000033b fd48                CLRR     0x37
+0000033c feb6                MOVR     0x49, ToAcc
+0000033d dbfc                XORIA    0x3
+0000033e f2fc                BTRSC    STATUS, Z
+0000033f c4bb                LGOTO    0x344; main.o:_02246_DS_=0x344
+00000340 feb6                MOVR     0x49, ToAcc
+00000341 dbfb                XORIA    0x4
+00000342 f6fc                BTRSS    STATUS, Z
+00000343 c4a1                LGOTO    0x35e; main.o:_02258_DS_=0x35e
+main.o:_02246_DS_:
+00000344 defd                MOVIA    0x2
+00000345 ff32                MOVAR    0x4d
+00000346 defe                MOVIA    0x1
+00000347 ff31                MOVAR    0x4e
+00000348 c4a1                LGOTO    0x35e; main.o:_02258_DS_=0x35e
+main.o:_02249_DS_:
+00000349 fec5                MOVR     0x3a, ToAcc
+0000034a f6fc                BTRSS    STATUS, Z
+0000034b c4a1                LGOTO    0x35e; main.o:_02258_DS_=0x35e
+0000034c feb2                MOVR     0x4d, ToAcc
+0000034d dbfe                XORIA    0x1
+0000034e f6fc                BTRSS    STATUS, Z
+0000034f c4ac                LGOTO    0x353; main.o:_02251_DS_=0x353
+00000350 defe                MOVIA    0x1
+00000351 ff45                MOVAR    0x3a
+00000352 c4a1                LGOTO    0x35e; main.o:_02258_DS_=0x35e
+main.o:_02251_DS_:
+00000353 defc                MOVIA    0x3
+00000354 ff32                MOVAR    0x4d
+00000355 defe                MOVIA    0x1
+00000356 ff45                MOVAR    0x3a
+00000357 ff31                MOVAR    0x4e
+00000358 c4a1                LGOTO    0x35e; main.o:_02258_DS_=0x35e
+main.o:_02255_DS_:
+00000359 fd48                CLRR     0x37
+0000035a defb                MOVIA    0x4
+0000035b ff32                MOVAR    0x4d
+0000035c defe                MOVIA    0x1
+0000035d ff31                MOVAR    0x4e
+main.o:_02258_DS_:
+0000035e ffef                RET
+_wakeup_init:
+0000035f fd4e                CLRR     0x31
+00000360 fd37                CLRR     0x48
+00000361 fd4d                CLRR     0x32
+00000362 fd39                CLRR     0x46
+00000363 fd4b                CLRR     0x34
+00000364 fd4a                CLRR     0x35
+00000365 fd49                CLRR     0x36
+00000366 fd48                CLRR     0x37
+00000367 fd47                CLRR     0x38
+00000368 fd46                CLRR     0x39
+00000369 fd45                CLRR     0x3a
+0000036a fd44                CLRR     0x3b
+0000036b fd43                CLRR     0x3c
+0000036c fd3b                CLRR     0x44
+0000036d fd3a                CLRR     0x45
+0000036e fd42                CLRR     0x3d
+0000036f fd41                CLRR     0x3e
+00000370 fd40                CLRR     0x3f
+00000371 fd3f                CLRR     0x40
+00000372 fd3e                CLRR     0x41
+00000373 fd3d                CLRR     0x42
+00000374 fd3c                CLRR     0x43
+00000375 fd38                CLRR     0x47
+00000376 defe                MOVIA    0x1
+00000377 ff36                MOVAR    0x49
+00000378 fd35                CLRR     0x4a
+00000379 fd34                CLRR     0x4b
+0000037a fd33                CLRR     0x4c
+0000037b fd32                CLRR     0x4d
+0000037c fd31                CLRR     0x4e
+0000037d fd30                CLRR     0x4f
+0000037e fd2f                CLRR     0x50
+0000037f fd2e                CLRR     0x51
+00000380 fd2d                CLRR     0x52
+00000381 fd2c                CLRR     0x53
+00000382 fd2b                CLRR     0x54
+00000383 ffef                RET
+_main:
+00000384 ffec                DISI
+00000385 fdff                CLRA
+00000386 fff9                IOST     IOSTB
+00000387 defe                MOVIA    0x1
+00000388 ff79                MOVAR    PORTB
+00000389 e1f7                BCR      PCON, PHPA5
+0000038a de4e                MOVIA    0xb1
+0000038b fffa                IOST     IOSTA
+0000038c defe                MOVIA    0x1
+0000038d ff6a                MOVAR    AWUCON
+0000038e de91                MOVIA    0x6e
+0000038f fff6                IOST     APHCON
+00000390 defb                MOVIA    0x4
+00000391 ff7a                MOVAR    PORTA
+00000392 fdff                CLRA
+00000393 fff0                IOST     PCON1
+00000394 de7a                MOVIA    0x85
+00000395 ff7e                MOVAR    TMR0
+00000396 defd                MOVIA    0x2
+00000397 fffc                T0MD
+00000398 defc                MOVIA    0x3
+00000399 ff71                MOVAR    INTE
+0000039a defe                MOVIA    0x1
+0000039b fff0                IOST     PCON1
+0000039c fd70                CLRR     INTF
+0000039d fffb                ENI
+0000039e d7fc                LCALL    0x3; _init_parameter=0x3
+main.o:_02091_DS_:
+0000039f fffd                CLRWDT
+000003a0 d3e4                LCALL    0x41b; _LVD_handle=0x41b
+000003a1 d3d6                LCALL    0x429; _key_handle=0x429
+000003a2 feb7                MOVR     0x48, ToAcc
+000003a3 dbfe                XORIA    0x1
+000003a4 f6fc                BTRSS    STATUS, Z
+000003a5 c460                LGOTO    0x39f; main.o:_02091_DS_=0x39f
+000003a6 e077                BCR      PCON, WDTEN
+000003a7 fe7a                MOVR     PORTA, ToReg
+000003a8 fd37                CLRR     0x48
+000003a9 fffe                SLEEP
+000003aa ffff                NOP
+000003ab ffff                NOP
+000003ac defe                MOVIA    0x1
+000003ad ff04                MOVAR    0x7b
+000003ae deff                MOVIA    0x0
+000003af d422                LCALL    0x3dd; _delay_ms=0x3dd
+000003b0 d7fc                LCALL    0x3; _init_parameter=0x3
+000003b1 e477                BSR      PCON, WDTEN
+000003b2 c460                LGOTO    0x39f; main.o:_02091_DS_=0x39f
+000003b3 ffef                RET
+___cinit_load__:
+___cinit_run__:
+000003b4 e0fc                BCR      STATUS, BK0
+000003b5 fd4e                CLRR     0x31
+000003b6 fd4d                CLRR     0x32
+000003b7 fd4b                CLRR     0x34
+000003b8 fd4a                CLRR     0x35
+000003b9 fd49                CLRR     0x36
+000003ba fd48                CLRR     0x37
+000003bb fd47                CLRR     0x38
+000003bc fd46                CLRR     0x39
+000003bd fd45                CLRR     0x3a
+000003be fd44                CLRR     0x3b
+000003bf fd43                CLRR     0x3c
+000003c0 fd42                CLRR     0x3d
+000003c1 fd41                CLRR     0x3e
+000003c2 fd40                CLRR     0x3f
+000003c3 fd3f                CLRR     0x40
+000003c4 fd3e                CLRR     0x41
+000003c5 fd3d                CLRR     0x42
+000003c6 fd3c                CLRR     0x43
+000003c7 fd50                CLRR     0x2f
+000003c8 fd4f                CLRR     0x30
+000003c9 fd3b                CLRR     0x44
+000003ca fd3a                CLRR     0x45
+000003cb fd39                CLRR     0x46
+000003cc fd38                CLRR     0x47
+000003cd fd37                CLRR     0x48
+000003ce fd36                CLRR     0x49
+000003cf fd35                CLRR     0x4a
+000003d0 fd34                CLRR     0x4b
+000003d1 fd33                CLRR     0x4c
+000003d2 fd32                CLRR     0x4d
+000003d3 fd31                CLRR     0x4e
+000003d4 fd30                CLRR     0x4f
+000003d5 fd2f                CLRR     0x50
+000003d6 fd2e                CLRR     0x51
+000003d7 fd2d                CLRR     0x52
+000003d8 fd2c                CLRR     0x53
+000003d9 fd2b                CLRR     0x54
+000003da def5                MOVIA    0xa
+000003db ff4c                MOVAR    0x33
+000003dc ffef                RET
+_delay_ms:
+000003dd ff5e                MOVAR    0x21
+000003de fe84                MOVR     0x7b, ToAcc
+000003df ff5f                MOVAR    0x20
+main.o:_02031_DS_:
+000003e0 fede                MOVR     0x21, ToAcc
+000003e1 da7f                ADDIA    0x80
+000003e2 da7f                ADDIA    0x80
+000003e3 f6fc                BTRSS    STATUS, Z
+000003e4 c418                LGOTO    0x3e7; main.o:_02053_DS_=0x3e7
+000003e5 defe                MOVIA    0x1
+000003e6 fbdf                SUBAR    0x20, ToAcc
+main.o:_02053_DS_:
+000003e7 f7fc                BTRSS    STATUS, C
+000003e8 c406                LGOTO    0x3f9; main.o:_02033_DS_=0x3f9
+000003e9 de9b                MOVIA    0x64
+000003ea ff5d                MOVAR    0x22
+000003eb fd5c                CLRR     0x23
+main.o:_02029_DS_:
+000003ec de00                MOVIA    0xff
+000003ed fc5d                ADDAR    0x22, ToReg
+000003ee de00                MOVIA    0xff
+000003ef cb5c                ADCAR    0x23, ToReg
+000003f0 fedc                MOVR     0x23, ToAcc
+000003f1 eedd                IORAR    0x22, ToAcc
+000003f2 f6fc                BTRSS    STATUS, Z
+000003f3 c413                LGOTO    0x3ec; main.o:_02029_DS_=0x3ec
+000003f4 de00                MOVIA    0xff
+000003f5 fc5f                ADDAR    0x20, ToReg
+000003f6 de00                MOVIA    0xff
+000003f7 cb5e                ADCAR    0x21, ToReg
+000003f8 c41f                LGOTO    0x3e0; main.o:_02031_DS_=0x3e0
+main.o:_02033_DS_:
+000003f9 ffef                RET
+_Turn_off_GIR_PWM:
+000003fa ff95                SFUNR    T2CR1
+000003fb ff5e                MOVAR    0x21
+000003fc e05e                BCR      0x21, 0x7
+000003fd fede                MOVR     0x21, ToAcc
+000003fe ffb5                SFUN     T2CR1
+000003ff ff95                SFUNR    T2CR1
+00000400 ff5e                MOVAR    0x21
+00000401 e3de                BCR      0x21, 0x0
+00000402 fede                MOVR     0x21, ToAcc
+00000403 ffb5                SFUN     T2CR1
+00000404 ffef                RET
+_Turn_off_light_PWM:
+00000405 ff9e                SFUNR    T1CR1
+00000406 ff5e                MOVAR    0x21
+00000407 e05e                BCR      0x21, 0x7
+00000408 fede                MOVR     0x21, ToAcc
+00000409 ffbe                SFUN     T1CR1
+0000040a ff9e                SFUNR    T1CR1
+0000040b ff5e                MOVAR    0x21
+0000040c e3de                BCR      0x21, 0x0
+0000040d fede                MOVR     0x21, ToAcc
+0000040e ffbe                SFUN     T1CR1
+0000040f ffef                RET
+_SET_Green_IR_flash:
+00000410 de3b                MOVIA    0xc4
+00000411 ff66                MOVAR    TMRH
+00000412 de38                MOVIA    0xc7
+00000413 ffb6                SFUN     TMR2
+00000414 de1c                MOVIA    0xe3
+00000415 ffb3                SFUN     PWM2DUTY
+00000416 def9                MOVIA    0x6
+00000417 ffb4                SFUN     T2CR2
+00000418 de7c                MOVIA    0x83
+00000419 ffb5                SFUN     T2CR1
+0000041a ffef                RET
+_LVD_handle:
+0000041b feab                MOVR     0x54, ToAcc
+0000041c dbfe                XORIA    0x1
+0000041d f6fc                BTRSS    STATUS, Z
+0000041e c3de                LGOTO    0x421; main.o:_02570_DS_=0x421
+0000041f fd2b                CLRR     0x54
+00000420 d52c                LCALL    0x2d3; _read_LVD=0x2d3
+main.o:_02570_DS_:
+00000421 ffef                RET
+_key_power_off:
+00000422 d3fa                LCALL    0x405; _Turn_off_light_PWM=0x405
+00000423 d405                LCALL    0x3fa; _Turn_off_GIR_PWM=0x3fa
+00000424 e279                BCR      PORTB, PB3
+00000425 e7f9                BSR      PORTB, PB0
+00000426 e2f9                BCR      PORTB, PB2
+00000427 e6fa                BSR      PORTA, PA2
+00000428 ffef                RET
+_key_handle:
+00000429 d4e0                LCALL    0x31f; _key2_function=0x31f
+0000042a d7f6                LCALL    0x9; _key3_function=0x9
+0000042b ffef                RET
+_key_scan:
+0000042c d5cf                LCALL    0x230; _key2_scan=0x230
+0000042d d630                LCALL    0x1cf; _key3_scan=0x1cf
+0000042e ffef                RET
+_IR2_Switch:
+0000042f ffef                RET
+__checksum:
+__CHECKSUM_ADDR__:

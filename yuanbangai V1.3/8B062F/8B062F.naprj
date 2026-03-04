@@ -1,0 +1,163 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <PropertyGroup Condition="">
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <AssemblyName>8B062F</AssemblyName>
+    <Bank0Only>False</Bank0Only>
+    <BankselOptLevel>2</BankselOptLevel>
+    <BuildCCompilerVersion></BuildCCompilerVersion>
+    <BuildNYASMVersion>NYASM 2.80 [Build: 251121.00]</BuildNYASMVersion>
+    <BuildNYIDEVersion>NYIDE 5.90 [Build: 251128.00]</BuildNYIDEVersion>
+    <CCompilerInstallDir></CCompilerInstallDir>
+    <ChipId>NY8B062F</ChipId>
+    <ClientName>88T</ClientName>
+    <Configuration>Debug</Configuration>
+    <GenAsmListFile>True</GenAsmListFile>
+    <GenListFile>True</GenListFile>
+    <GenMapFile>True</GenMapFile>
+    <InitializeBss>False</InitializeBss>
+    <NYASMInstallDir>E:\Nyquest\NYASM\</NYASMInstallDir>
+    <NYIDEInstallDir>C:\Nyquest\NYIDE\</NYIDEInstallDir>
+    <OutputType>bin</OutputType>
+    <Platform>CNy8</Platform>
+    <ProjectGuid>{7392041B-0B7C-4FEA-88FE-3CAAEE5AC577}</ProjectGuid>
+    <ProjectOptionChanged>False</ProjectOptionChanged>
+    <ReservedInterruptRam>2</ReservedInterruptRam>
+    <ReservedRam>8</ReservedRam>
+    <RootNamespace>_B062F</RootNamespace>
+    <TrimSetting>+ 0%</TrimSetting>
+    <WarningMsgCode0>112</WarningMsgCode0>
+    <WarningMsgCode1>112</WarningMsgCode1>
+    <WarningMsgCode2>112</WarningMsgCode2>
+    <WarningMsgCode3>112</WarningMsgCode3>
+    <WarningMsgCode4>112</WarningMsgCode4>
+    <WarningMsgCount>0</WarningMsgCount>
+    <WarningMsgFileName0>C:\Users\Administrator\Desktop\xiangmer\yuanbangai\8B062F\main.c</WarningMsgFileName0>
+    <WarningMsgFileName1>C:\Users\Administrator\Desktop\xiangmer\yuanbangai\8B062F\main.c</WarningMsgFileName1>
+    <WarningMsgFileName2>C:\Users\Administrator\Desktop\xiangmer\yuanbangai\8B062F\main.c</WarningMsgFileName2>
+    <WarningMsgFileName3>C:\Users\Administrator\Desktop\xiangmer\yuanbangai\8B062F\main.c</WarningMsgFileName3>
+    <WarningMsgFileName4>C:\Users\Administrator\Desktop\xiangmer\yuanbangai\8B062F\main.c</WarningMsgFileName4>
+    <WarningMsgLineNumber0>279</WarningMsgLineNumber0>
+    <WarningMsgLineNumber1>323</WarningMsgLineNumber1>
+    <WarningMsgLineNumber2>334</WarningMsgLineNumber2>
+    <WarningMsgLineNumber3>344</WarningMsgLineNumber3>
+    <WarningMsgLineNumber4>347</WarningMsgLineNumber4>
+    <WarningMsgMessage0>main.c:279: warning 112: function 'DISI' implicit declaration</WarningMsgMessage0>
+    <WarningMsgMessage1>main.c:323: warning 112: function 'ENI' implicit declaration</WarningMsgMessage1>
+    <WarningMsgMessage2>main.c:334: warning 112: function 'CLRWDT' implicit declaration</WarningMsgMessage2>
+    <WarningMsgMessage3>main.c:344: warning 112: function 'UPDATE_REG' implicit declaration</WarningMsgMessage3>
+    <WarningMsgMessage4>main.c:347: warning 112: function 'SLEEP' implicit declaration</WarningMsgMessage4>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>True</DebugSymbols>
+    <DebugType>Full</DebugType>
+    <Optimize>False</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>False</DebugSymbols>
+    <DebugType>None</DebugType>
+    <Optimize>True</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="8B062F.cb" EntryPoint="false" MetaData="" />
+    <Compile Include="main.c" EntryPoint="false" MetaData="" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Client: 88T" EntryPoint="false" MetaData="" />
+    <Reference Include="Config Block: 8B062F.cb" EntryPoint="false" MetaData="" />
+    <Reference Include="IC Body: NY8B062F" EntryPoint="false" MetaData="" />
+  </ItemGroup>
+  <ItemGroup>
+    <ApplicationDefinition Include="..\..\..\..\..\..\Nyquest\NY8_Example_Code\include\NY8 C\NY8_constant.h" EntryPoint="false" MetaData="Dependency Files\NY8_constant.h" />
+    <ApplicationDefinition Include="..\..\..\..\..\..\Nyquest\NY8_Example_Code\include\NY8 C\ny8b062f_constant.h" EntryPoint="false" MetaData="Dependency Files\ny8b062f_constant.h" />
+    <Folder Include="Dependency Files" EntryPoint="false" MetaData="" />
+  </ItemGroup>
+  <Properties>
+    <Array name="ActionFiles" />
+    <Array name="bookmarks" />
+    <Array name="EEPROMOverwriteData" />
+    <Array name="ExternalResource" />
+    <Array name="files">
+      <Element value="main.c|True" />
+      <Element value="../../../../Nyquest/NY8_Example_Code/include/NY8 C/ny8b062f_constant.h|False" />
+      <Element value="../../../../../../Nyquest/NY8_Example_Code/include/NY8 C/ny8b062f_constant.h|True" />
+      <Element value="../../../../../../Nyquest/NYC_NY8/include/ny8b062f.h|False" />
+    </Array>
+    <Array name="MelodyDatabaseFiles" />
+    <Array name="RegisterWindowExpandInfo">
+      <Element value="R-Page|False" />
+      <Element value="INDF@R-Page|False" />
+      <Element value="TMR0@R-Page|False" />
+      <Element value="PCL@R-Page|False" />
+      <Element value="STATUS@R-Page|False" />
+      <Element value="FSR@R-Page|False" />
+      <Element value="PORTA@R-Page|False" />
+      <Element value="PORTB@R-Page|False" />
+      <Element value="PCON@R-Page|False" />
+      <Element value="BWUCON@R-Page|False" />
+      <Element value="PCHBUF@R-Page|False" />
+      <Element value="ABPLCON@R-Page|False" />
+      <Element value="BPHCON@R-Page|False" />
+      <Element value="INTE@R-Page|False" />
+      <Element value="INTF@R-Page|False" />
+      <Element value="ADMD@R-Page|False" />
+      <Element value="ADR@R-Page|False" />
+      <Element value="ADD@R-Page|False" />
+      <Element value="ADVREFH@R-Page|False" />
+      <Element value="ADCR@R-Page|False" />
+      <Element value="AWUCON@R-Page|False" />
+      <Element value="PACON@R-Page|False" />
+      <Element value="ADJMD@R-Page|False" />
+      <Element value="INTEDG@R-Page|False" />
+      <Element value="TMRH@R-Page|False" />
+      <Element value="ANAEN@R-Page|False" />
+      <Element value="RFC@R-Page|False" />
+      <Element value="TM3RH@R-Page|False" />
+      <Element value="INTE2@R-Page|False" />
+      <Element value="F-Page|False" />
+      <Element value="IOSTA@F-Page|False" />
+      <Element value="IOSTB@F-Page|False" />
+      <Element value="APHCON@F-Page|False" />
+      <Element value="PS0CV@F-Page|False" />
+      <Element value="BODCON@F-Page|False" />
+      <Element value="CMPCR@F-Page|False" />
+      <Element value="PCON1@F-Page|False" />
+      <Element value="S-Page|False" />
+      <Element value="TMR1@S-Page|False" />
+      <Element value="T1CR1@S-Page|False" />
+      <Element value="T1CR2@S-Page|False" />
+      <Element value="PWM1DUTY@S-Page|False" />
+      <Element value="PS1CV@S-Page|False" />
+      <Element value="BZ1CR@S-Page|False" />
+      <Element value="IRCR@S-Page|False" />
+      <Element value="TBHP@S-Page|False" />
+      <Element value="TBHD@S-Page|False" />
+      <Element value="TMR2@S-Page|False" />
+      <Element value="T2CR1@S-Page|False" />
+      <Element value="T2CR2@S-Page|False" />
+      <Element value="PWM2DUTY@S-Page|False" />
+      <Element value="PS2CV@S-Page|False" />
+      <Element value="BZ2CR@S-Page|False" />
+      <Element value="OSCCR@S-Page|False" />
+      <Element value="TMR3@S-Page|False" />
+      <Element value="T3CR1@S-Page|False" />
+      <Element value="T3CR2@S-Page|False" />
+      <Element value="PWM3DUTY@S-Page|False" />
+      <Element value="PS3CV@S-Page|False" />
+      <Element value="BZ3CR@S-Page|False" />
+      <Element value="P4CR1@S-Page|False" />
+      <Element value="PWM4DUTY@S-Page|False" />
+    </Array>
+    <Array name="ResourceManager" />
+    <Array name="UpdateableResources" />
+    <Array name="VoiceFiles" />
+    <Array name="VRModule" />
+    <Array name="WatchItemInfo">
+      <Element value="NewItem|0" />
+      <Element value="enter_sleep_flag|0" />
+      <Element value="state_flag|0" />
+    </Array>
+  </Properties>
+</Project>
